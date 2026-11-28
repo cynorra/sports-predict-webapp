@@ -1,22 +1,8 @@
 {
-  "generatedAt": "2026-11-28T01:30:20.136Z",
+  "generatedAt": "2026-11-28T13:17:20.756Z",
   "source": "SportAPI (sportapi.ai)",
   "days": 4,
   "matches": [
-    {
-      "id": 19012157,
-      "kickoff": "2026-11-28T03:00:00Z",
-      "league": "US Major League Soccer",
-      "home": "Salt Lake",
-      "away": "Whitecaps"
-    },
-    {
-      "id": 18680756,
-      "kickoff": "2026-11-28T13:00:00Z",
-      "league": "Spanish La Liga",
-      "home": "Betis",
-      "away": "Rayo"
-    },
     {
       "id": 18656226,
       "kickoff": "2026-11-28T14:00:00Z",
