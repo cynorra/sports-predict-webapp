@@ -1,8 +1,41 @@
 {
-  "generatedAt": "2026-11-30T00:28:55.323Z",
+  "generatedAt": "2026-12-01T08:37:13.414Z",
   "source": "SportAPI (sportapi.ai)",
   "days": 5,
   "matches": [
+    {
+      "id": 18680753,
+      "date": "2026-11-30",
+      "kickoff": "2026-11-30T20:00:00Z",
+      "league": "Spanish La Liga",
+      "home": "Espanyol",
+      "away": "Getafe",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "FT"
+    },
+    {
+      "id": 18705440,
+      "date": "2026-11-30",
+      "kickoff": "2026-11-30T17:30:00Z",
+      "league": "Italian Serie A",
+      "home": "Lecce",
+      "away": "Atalanta",
+      "homeScore": 1,
+      "awayScore": 2,
+      "status": "FT"
+    },
+    {
+      "id": 18705441,
+      "date": "2026-11-30",
+      "kickoff": "2026-11-30T19:45:00Z",
+      "league": "Italian Serie A",
+      "home": "Cagliari",
+      "away": "AC Milan",
+      "homeScore": 0,
+      "awayScore": 1,
+      "status": "FT"
+    },
     {
       "id": 18680750,
       "date": "2026-11-29",
@@ -496,204 +529,6 @@
       "away": "Santander",
       "homeScore": 1,
       "awayScore": 3,
-      "status": "FT"
-    },
-    {
-      "id": 18597832,
-      "date": "2026-11-26",
-      "kickoff": "2026-11-26T17:45:00Z",
-      "league": "UEFA Europa League",
-      "home": "Beşiktaş",
-      "away": "H Be'er Sheva",
-      "homeScore": 2,
-      "awayScore": 1,
-      "status": "FT"
-    },
-    {
-      "id": 18597833,
-      "date": "2026-11-26",
-      "kickoff": "2026-11-26T17:45:00Z",
-      "league": "UEFA Europa League",
-      "home": "Celta Vigo",
-      "away": "Bournemouth",
-      "homeScore": 1,
-      "awayScore": 2,
-      "status": "FT"
-    },
-    {
-      "id": 18597834,
-      "date": "2026-11-26",
-      "kickoff": "2026-11-26T17:45:00Z",
-      "league": "UEFA Europa League",
-      "home": "Dinamo Zagreb",
-      "away": "Leverkusen",
-      "homeScore": 0,
-      "awayScore": 2,
-      "status": "FT"
-    },
-    {
-      "id": 18597835,
-      "date": "2026-11-26",
-      "kickoff": "2026-11-26T17:45:00Z",
-      "league": "UEFA Europa League",
-      "home": "Marseille",
-      "away": "Levski Sofia",
-      "homeScore": 1,
-      "awayScore": 0,
-      "status": "FT"
-    },
-    {
-      "id": 18597836,
-      "date": "2026-11-26",
-      "kickoff": "2026-11-26T17:45:00Z",
-      "league": "UEFA Europa League",
-      "home": "Olympiakos",
-      "away": "AC Milan",
-      "homeScore": 2,
-      "awayScore": 4,
-      "status": "FT"
-    },
-    {
-      "id": 18597837,
-      "date": "2026-11-26",
-      "kickoff": "2026-11-26T17:45:00Z",
-      "league": "UEFA Europa League",
-      "home": "RB Salzburg",
-      "away": "Ararat-Armenia",
-      "homeScore": 2,
-      "awayScore": 0,
-      "status": "FT"
-    },
-    {
-      "id": 18597838,
-      "date": "2026-11-26",
-      "kickoff": "2026-11-26T17:45:00Z",
-      "league": "UEFA Europa League",
-      "home": "R. Union SG",
-      "away": "Lech",
-      "homeScore": 2,
-      "awayScore": 2,
-      "status": "FT"
-    },
-    {
-      "id": 18597839,
-      "date": "2026-11-26",
-      "kickoff": "2026-11-26T17:45:00Z",
-      "league": "UEFA Europa League",
-      "home": "Plzeň",
-      "away": "Benfica",
-      "homeScore": 4,
-      "awayScore": 0,
-      "status": "FT"
-    },
-    {
-      "id": 18597840,
-      "date": "2026-11-26",
-      "kickoff": "2026-11-26T20:00:00Z",
-      "league": "UEFA Europa League",
-      "home": "Crystal Palace",
-      "away": "Real Sociedad",
-      "homeScore": 2,
-      "awayScore": 1,
-      "status": "FT"
-    },
-    {
-      "id": 18597841,
-      "date": "2026-11-26",
-      "kickoff": "2026-11-26T20:00:00Z",
-      "league": "UEFA Europa League",
-      "home": "Ferencváros",
-      "away": "Celje",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "FT"
-    },
-    {
-      "id": 18597842,
-      "date": "2026-11-26",
-      "kickoff": "2026-11-26T20:00:00Z",
-      "league": "UEFA Europa League",
-      "home": "Hoffenheim",
-      "away": "Sturm",
-      "homeScore": 3,
-      "awayScore": 1,
-      "status": "FT"
-    },
-    {
-      "id": 18597843,
-      "date": "2026-11-26",
-      "kickoff": "2026-11-26T20:00:00Z",
-      "league": "UEFA Europa League",
-      "home": "Juventus",
-      "away": "Omonia",
-      "homeScore": 4,
-      "awayScore": 1,
-      "status": "FT"
-    },
-    {
-      "id": 18597844,
-      "date": "2026-11-26",
-      "kickoff": "2026-11-26T20:00:00Z",
-      "league": "UEFA Europa League",
-      "home": "NEC",
-      "away": "Rennes",
-      "homeScore": 3,
-      "awayScore": 1,
-      "status": "FT"
-    },
-    {
-      "id": 18597845,
-      "date": "2026-11-26",
-      "kickoff": "2026-11-26T20:00:00Z",
-      "league": "UEFA Europa League",
-      "home": "OFI",
-      "away": "Anderlecht",
-      "homeScore": 1,
-      "awayScore": 3,
-      "status": "FT"
-    },
-    {
-      "id": 18597846,
-      "date": "2026-11-26",
-      "kickoff": "2026-11-26T20:00:00Z",
-      "league": "UEFA Europa League",
-      "home": "Lyon",
-      "away": "Lillestrøm",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "FT"
-    },
-    {
-      "id": 18597847,
-      "date": "2026-11-26",
-      "kickoff": "2026-11-26T20:00:00Z",
-      "league": "UEFA Europa League",
-      "home": "Sparta Prague",
-      "away": "AZ",
-      "homeScore": 2,
-      "awayScore": 4,
-      "status": "FT"
-    },
-    {
-      "id": 18597848,
-      "date": "2026-11-26",
-      "kickoff": "2026-11-26T20:00:00Z",
-      "league": "UEFA Europa League",
-      "home": "Sunderland",
-      "away": "Jagiellonia",
-      "homeScore": 1,
-      "awayScore": 1,
-      "status": "FT"
-    },
-    {
-      "id": 18597849,
-      "date": "2026-11-26",
-      "kickoff": "2026-11-26T20:00:00Z",
-      "league": "UEFA Europa League",
-      "home": "Torreense",
-      "away": "Celtic",
-      "homeScore": 1,
-      "awayScore": 2,
       "status": "FT"
     }
   ]
