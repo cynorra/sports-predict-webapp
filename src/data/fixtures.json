@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-11-30T15:47:35.542Z",
+  "generatedAt": "2026-12-03T15:09:23.482Z",
   "sources": [
     "football-data.org (results and fixtures)"
   ],
-  "ratingMatches": 6017,
+  "ratingMatches": 6033,
   "fixtures": [
     {
       "id": "575415",
@@ -11,8 +11,8 @@
       "home": "Barça",
       "away": "Man City",
       "kickoff": "2026-12-08T20:00:00Z",
-      "homeElo": 1857,
-      "awayElo": 1717,
+      "homeElo": 1862,
+      "awayElo": 1724,
       "homeCrest": "https://crests.football-data.org/81.png",
       "awayCrest": "https://crests.football-data.org/65.png"
     },
@@ -22,7 +22,7 @@
       "home": "Aston Villa",
       "away": "PSG",
       "kickoff": "2026-12-08T20:00:00Z",
-      "homeElo": 1614,
+      "homeElo": 1620,
       "awayElo": 1894,
       "homeCrest": "https://crests.football-data.org/58.png",
       "awayCrest": "https://crests.football-data.org/524.png"
@@ -66,7 +66,7 @@
       "home": "Man United",
       "away": "RB Leipzig",
       "kickoff": "2026-12-08T20:00:00Z",
-      "homeElo": 1551,
+      "homeElo": 1544,
       "awayElo": 1626,
       "homeCrest": "https://crests.football-data.org/66.png",
       "awayCrest": "https://crests.football-data.org/721.png"
@@ -99,8 +99,8 @@
       "home": "Arsenal",
       "away": "Real Madrid",
       "kickoff": "2026-12-09T20:00:00Z",
-      "homeElo": 1843,
-      "awayElo": 1818,
+      "homeElo": 1839,
+      "awayElo": 1825,
       "homeCrest": "https://crests.football-data.org/57.png",
       "awayCrest": "https://crests.football-data.org/86.png"
     },
@@ -122,7 +122,7 @@
       "away": "Atleti",
       "kickoff": "2026-12-09T20:00:00Z",
       "homeElo": 1714,
-      "awayElo": 1693,
+      "awayElo": 1689,
       "homeCrest": "https://crests.football-data.org/674.png",
       "awayCrest": "https://crests.football-data.org/78.png"
     },
@@ -132,7 +132,7 @@
       "home": "Liverpool",
       "away": "Porto",
       "kickoff": "2026-12-09T20:00:00Z",
-      "homeElo": 1703,
+      "homeElo": 1707,
       "awayElo": 1765,
       "homeCrest": "https://crests.football-data.org/64.png",
       "awayCrest": "https://crests.football-data.org/503.png"
