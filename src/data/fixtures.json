@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-03T15:09:23.482Z",
+  "generatedAt": "2026-12-05T13:30:54.966Z",
   "sources": [
     "football-data.org (results and fixtures)"
   ],
-  "ratingMatches": 6033,
+  "ratingMatches": 6040,
   "fixtures": [
     {
       "id": "575415",
@@ -23,7 +23,7 @@
       "away": "PSG",
       "kickoff": "2026-12-08T20:00:00Z",
       "homeElo": 1620,
-      "awayElo": 1894,
+      "awayElo": 1899,
       "homeCrest": "https://crests.football-data.org/58.png",
       "awayCrest": "https://crests.football-data.org/524.png"
     },
@@ -33,7 +33,7 @@
       "home": "Bayern",
       "away": "Slavia Praha",
       "kickoff": "2026-12-08T20:00:00Z",
-      "homeElo": 1850,
+      "homeElo": 1852,
       "awayElo": 1403,
       "homeCrest": "https://crests.football-data.org/5.png",
       "awayCrest": "https://crests.football-data.org/930.png"
@@ -55,8 +55,8 @@
       "home": "Roma",
       "away": "Sporting CP",
       "kickoff": "2026-12-08T20:00:00Z",
-      "homeElo": 1708,
-      "awayElo": 1733,
+      "homeElo": 1696,
+      "awayElo": 1735,
       "homeCrest": "https://crests.football-data.org/100.png",
       "awayCrest": "https://crests.football-data.org/498.png"
     },
