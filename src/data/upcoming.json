@@ -1,176 +1,8 @@
 {
-  "generatedAt": "2026-12-06T13:43:41.762Z",
+  "generatedAt": "2026-12-07T00:24:21.229Z",
   "source": "SportAPI (sportapi.ai)",
   "days": 4,
   "matches": [
-    {
-      "id": 18888931,
-      "kickoff": "2026-12-06T14:00:00Z",
-      "league": "Italian Serie A",
-      "home": "Lazio",
-      "away": "Atalanta"
-    },
-    {
-      "id": 18888934,
-      "kickoff": "2026-12-06T14:00:00Z",
-      "league": "French Ligue 1",
-      "home": "Troyes",
-      "away": "Lyon"
-    },
-    {
-      "id": 18888982,
-      "kickoff": "2026-12-06T14:00:00Z",
-      "league": "Premier League",
-      "home": "Everton",
-      "away": "Fulham"
-    },
-    {
-      "id": 18888983,
-      "kickoff": "2026-12-06T14:00:00Z",
-      "league": "Premier League",
-      "home": "Newcastle",
-      "away": "Sunderland"
-    },
-    {
-      "id": 18862576,
-      "kickoff": "2026-12-06T14:30:00Z",
-      "league": "German Bundesliga",
-      "home": "Schalke 04",
-      "away": "Dortmund"
-    },
-    {
-      "id": 19012678,
-      "kickoff": "2026-12-06T14:30:00Z",
-      "league": "FA Cup",
-      "home": "Fylde",
-      "away": "Luton"
-    },
-    {
-      "id": 18888919,
-      "kickoff": "2026-12-06T15:15:00Z",
-      "league": "Spanish La Liga",
-      "home": "Athletic",
-      "away": "Real Madrid"
-    },
-    {
-      "id": 19012675,
-      "kickoff": "2026-12-06T15:15:00Z",
-      "league": "FA Cup",
-      "home": "Crewe",
-      "away": "Plymouth"
-    },
-    {
-      "id": 18888964,
-      "kickoff": "2026-12-06T15:30:00Z",
-      "league": "Portuguese Primeira Liga",
-      "home": "Estrela",
-      "away": "Gil Vicente"
-    },
-    {
-      "id": 18888965,
-      "kickoff": "2026-12-06T15:30:00Z",
-      "league": "Portuguese Primeira Liga",
-      "home": "Rio Ave",
-      "away": "Casa Pia"
-    },
-    {
-      "id": 18888935,
-      "kickoff": "2026-12-06T16:15:00Z",
-      "league": "French Ligue 1",
-      "home": "Rennes",
-      "away": "Brest"
-    },
-    {
-      "id": 18862573,
-      "kickoff": "2026-12-06T16:30:00Z",
-      "league": "German Bundesliga",
-      "home": "Elversberg",
-      "away": "Stuttgart"
-    },
-    {
-      "id": 18888984,
-      "kickoff": "2026-12-06T16:30:00Z",
-      "league": "Premier League",
-      "home": "Spurs",
-      "away": "Arsenal"
-    },
-    {
-      "id": 18888932,
-      "kickoff": "2026-12-06T17:00:00Z",
-      "league": "Italian Serie A",
-      "home": "Juventus",
-      "away": "Udinese"
-    },
-    {
-      "id": 19553065,
-      "kickoff": "2026-12-06T17:00:00Z",
-      "league": "US Major League Soccer",
-      "home": "Charlotte",
-      "away": "Cincinnati"
-    },
-    {
-      "id": 18888922,
-      "kickoff": "2026-12-06T17:30:00Z",
-      "league": "Spanish La Liga",
-      "home": "Getafe",
-      "away": "Valencia"
-    },
-    {
-      "id": 19012681,
-      "kickoff": "2026-12-06T17:30:00Z",
-      "league": "FA Cup",
-      "home": "Plymouth P",
-      "away": "Barnet"
-    },
-    {
-      "id": 18888966,
-      "kickoff": "2026-12-06T18:00:00Z",
-      "league": "Portuguese Primeira Liga",
-      "home": "Estoril",
-      "away": "Vitória SC"
-    },
-    {
-      "id": 18888933,
-      "kickoff": "2026-12-06T19:45:00Z",
-      "league": "Italian Serie A",
-      "home": "AC Milan",
-      "away": "Parma"
-    },
-    {
-      "id": 18888936,
-      "kickoff": "2026-12-06T19:45:00Z",
-      "league": "French Ligue 1",
-      "home": "Marseille",
-      "away": "Nice"
-    },
-    {
-      "id": 18888920,
-      "kickoff": "2026-12-06T20:00:00Z",
-      "league": "Spanish La Liga",
-      "home": "Atlético",
-      "away": "Betis"
-    },
-    {
-      "id": 18888967,
-      "kickoff": "2026-12-06T20:30:00Z",
-      "league": "Portuguese Primeira Liga",
-      "home": "Famalicão",
-      "away": "Académico"
-    },
-    {
-      "id": 19572109,
-      "kickoff": "2026-12-06T20:30:00Z",
-      "league": "US Major League Soccer",
-      "home": "Dallas",
-      "away": "St. Louis"
-    },
-    {
-      "id": 19553066,
-      "kickoff": "2026-12-06T23:30:00Z",
-      "league": "US Major League Soccer",
-      "home": "Whitecaps",
-      "away": "Earthquakes"
-    },
     {
       "id": 18862841,
       "kickoff": "2026-12-07T02:07:00Z",
@@ -352,6 +184,132 @@
       "league": "UEFA Champions League",
       "home": "Stuttgart",
       "away": "Lille"
+    },
+    {
+      "id": 19013249,
+      "kickoff": "2026-12-10T17:45:00Z",
+      "league": "UEFA Europa League",
+      "home": "AZ",
+      "away": "Sturm"
+    },
+    {
+      "id": 19013250,
+      "kickoff": "2026-12-10T17:45:00Z",
+      "league": "UEFA Europa League",
+      "home": "Anderlecht",
+      "away": "Hoffenheim"
+    },
+    {
+      "id": 19013251,
+      "kickoff": "2026-12-10T17:45:00Z",
+      "league": "UEFA Europa League",
+      "home": "Ararat-Armenia",
+      "away": "NEC"
+    },
+    {
+      "id": 19013252,
+      "kickoff": "2026-12-10T17:45:00Z",
+      "league": "UEFA Europa League",
+      "home": "Celje",
+      "away": "Olympiakos"
+    },
+    {
+      "id": 19013253,
+      "kickoff": "2026-12-10T17:45:00Z",
+      "league": "UEFA Europa League",
+      "home": "H Be'er Sheva",
+      "away": "Juventus"
+    },
+    {
+      "id": 19013254,
+      "kickoff": "2026-12-10T17:45:00Z",
+      "league": "UEFA Europa League",
+      "home": "Jagiellonia",
+      "away": "Crystal Palace"
+    },
+    {
+      "id": 19013255,
+      "kickoff": "2026-12-10T17:45:00Z",
+      "league": "UEFA Europa League",
+      "home": "Marseille",
+      "away": "Celta Vigo"
+    },
+    {
+      "id": 19013256,
+      "kickoff": "2026-12-10T17:45:00Z",
+      "league": "UEFA Europa League",
+      "home": "Omonia",
+      "away": "Celtic"
+    },
+    {
+      "id": 19013257,
+      "kickoff": "2026-12-10T17:45:00Z",
+      "league": "UEFA Europa League",
+      "home": "Rennes",
+      "away": "Dinamo Zagreb"
+    },
+    {
+      "id": 19013258,
+      "kickoff": "2026-12-10T20:00:00Z",
+      "league": "UEFA Europa League",
+      "home": "AC Milan",
+      "away": "Sunderland"
+    },
+    {
+      "id": 19013259,
+      "kickoff": "2026-12-10T20:00:00Z",
+      "league": "UEFA Europa League",
+      "home": "Leverkusen",
+      "away": "Beşiktaş"
+    },
+    {
+      "id": 19013260,
+      "kickoff": "2026-12-10T20:00:00Z",
+      "league": "UEFA Europa League",
+      "home": "Benfica",
+      "away": "OFI"
+    },
+    {
+      "id": 19013261,
+      "kickoff": "2026-12-10T20:00:00Z",
+      "league": "UEFA Europa League",
+      "home": "Bournemouth",
+      "away": "Plzeň"
+    },
+    {
+      "id": 19013262,
+      "kickoff": "2026-12-10T20:00:00Z",
+      "league": "UEFA Europa League",
+      "home": "Lech",
+      "away": "Ferencváros"
+    },
+    {
+      "id": 19013263,
+      "kickoff": "2026-12-10T20:00:00Z",
+      "league": "UEFA Europa League",
+      "home": "Levski Sofia",
+      "away": "Lillestrøm"
+    },
+    {
+      "id": 19013264,
+      "kickoff": "2026-12-10T20:00:00Z",
+      "league": "UEFA Europa League",
+      "home": "Lyon",
+      "away": "R. Union SG"
+    },
+    {
+      "id": 19013265,
+      "kickoff": "2026-12-10T20:00:00Z",
+      "league": "UEFA Europa League",
+      "home": "Real Sociedad",
+      "away": "Torreense"
+    },
+    {
+      "id": 19013266,
+      "kickoff": "2026-12-10T20:00:00Z",
+      "league": "UEFA Europa League",
+      "home": "RB Salzburg",
+      "away": "Sparta Prague"
     }
   ]
 }
