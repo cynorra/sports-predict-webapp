@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-06T13:43:39.419Z",
+  "generatedAt": "2026-12-07T15:46:31.582Z",
   "sources": [
     "football-data.org (results and fixtures)"
   ],
-  "ratingMatches": 6062,
+  "ratingMatches": 6095,
   "fixtures": [
     {
       "id": "575415",
@@ -12,7 +12,7 @@
       "away": "Man City",
       "kickoff": "2026-12-08T20:00:00Z",
       "homeElo": 1864,
-      "awayElo": 1724,
+      "awayElo": 1723,
       "homeCrest": "https://crests.football-data.org/81.png",
       "awayCrest": "https://crests.football-data.org/65.png"
     },
@@ -22,7 +22,7 @@
       "home": "Aston Villa",
       "away": "PSG",
       "kickoff": "2026-12-08T20:00:00Z",
-      "homeElo": 1620,
+      "homeElo": 1614,
       "awayElo": 1899,
       "homeCrest": "https://crests.football-data.org/58.png",
       "awayCrest": "https://crests.football-data.org/524.png"
@@ -66,7 +66,7 @@
       "home": "Man United",
       "away": "RB Leipzig",
       "kickoff": "2026-12-08T20:00:00Z",
-      "homeElo": 1544,
+      "homeElo": 1554,
       "awayElo": 1603,
       "homeCrest": "https://crests.football-data.org/66.png",
       "awayCrest": "https://crests.football-data.org/721.png"
@@ -77,7 +77,7 @@
       "home": "Real Betis",
       "away": "Como 1907",
       "kickoff": "2026-12-09T17:45:00Z",
-      "homeElo": 1639,
+      "homeElo": 1652,
       "awayElo": 1708,
       "homeCrest": "https://crests.football-data.org/90.png",
       "awayCrest": "https://crests.football-data.org/7397.png"
@@ -99,8 +99,8 @@
       "home": "Arsenal",
       "away": "Real Madrid",
       "kickoff": "2026-12-09T20:00:00Z",
-      "homeElo": 1839,
-      "awayElo": 1825,
+      "homeElo": 1833,
+      "awayElo": 1819,
       "homeCrest": "https://crests.football-data.org/57.png",
       "awayCrest": "https://crests.football-data.org/86.png"
     },
@@ -110,7 +110,7 @@
       "home": "Dortmund",
       "away": "Inter",
       "kickoff": "2026-12-09T20:00:00Z",
-      "homeElo": 1707,
+      "homeElo": 1712,
       "awayElo": 1765,
       "homeCrest": "https://crests.football-data.org/4.png",
       "awayCrest": "https://crests.football-data.org/108.png"
@@ -121,8 +121,8 @@
       "home": "PSV",
       "away": "Atleti",
       "kickoff": "2026-12-09T20:00:00Z",
-      "homeElo": 1714,
-      "awayElo": 1689,
+      "homeElo": 1723,
+      "awayElo": 1676,
       "homeCrest": "https://crests.football-data.org/674.png",
       "awayCrest": "https://crests.football-data.org/78.png"
     },
@@ -132,7 +132,7 @@
       "home": "Liverpool",
       "away": "Porto",
       "kickoff": "2026-12-09T20:00:00Z",
-      "homeElo": 1707,
+      "homeElo": 1684,
       "awayElo": 1761,
       "homeCrest": "https://crests.football-data.org/64.png",
       "awayCrest": "https://crests.football-data.org/503.png"
