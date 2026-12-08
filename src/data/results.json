@@ -1,8 +1,41 @@
 {
-  "generatedAt": "2026-12-07T00:24:20.218Z",
+  "generatedAt": "2026-12-08T06:10:00.905Z",
   "source": "SportAPI (sportapi.ai)",
   "days": 5,
   "matches": [
+    {
+      "id": 18888926,
+      "date": "2026-12-07",
+      "kickoff": "2026-12-07T20:00:00Z",
+      "league": "Spanish La Liga",
+      "home": "Sevilla",
+      "away": "Málaga",
+      "homeScore": 6,
+      "awayScore": 1,
+      "status": "FT"
+    },
+    {
+      "id": 18913885,
+      "date": "2026-12-07",
+      "kickoff": "2026-12-07T17:30:00Z",
+      "league": "Italian Serie A",
+      "home": "Venezia",
+      "away": "Sassuolo",
+      "homeScore": 2,
+      "awayScore": 1,
+      "status": "FT"
+    },
+    {
+      "id": 18913886,
+      "date": "2026-12-07",
+      "kickoff": "2026-12-07T19:45:00Z",
+      "league": "Italian Serie A",
+      "home": "Fiorentina",
+      "away": "Cagliari",
+      "homeScore": 3,
+      "awayScore": 1,
+      "status": "FT"
+    },
     {
       "id": 18862573,
       "date": "2026-12-06",
@@ -496,17 +529,6 @@
       "away": "Espanyol",
       "homeScore": 2,
       "awayScore": 2,
-      "status": "FT"
-    },
-    {
-      "id": 18812107,
-      "date": "2026-12-03",
-      "kickoff": "2026-12-03T20:00:00Z",
-      "league": "Premier League",
-      "home": "Spurs",
-      "away": "Fulham",
-      "homeScore": 1,
-      "awayScore": 1,
       "status": "FT"
     }
   ]
