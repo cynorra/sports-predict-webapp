@@ -1,76 +1,10 @@
 {
-  "generatedAt": "2026-12-07T15:46:31.582Z",
+  "generatedAt": "2026-12-08T23:39:03.875Z",
   "sources": [
     "football-data.org (results and fixtures)"
   ],
-  "ratingMatches": 6095,
+  "ratingMatches": 6108,
   "fixtures": [
-    {
-      "id": "575415",
-      "competition": "UEFA Champions League",
-      "home": "Barça",
-      "away": "Man City",
-      "kickoff": "2026-12-08T20:00:00Z",
-      "homeElo": 1864,
-      "awayElo": 1723,
-      "homeCrest": "https://crests.football-data.org/81.png",
-      "awayCrest": "https://crests.football-data.org/65.png"
-    },
-    {
-      "id": "575416",
-      "competition": "UEFA Champions League",
-      "home": "Aston Villa",
-      "away": "PSG",
-      "kickoff": "2026-12-08T20:00:00Z",
-      "homeElo": 1614,
-      "awayElo": 1899,
-      "homeCrest": "https://crests.football-data.org/58.png",
-      "awayCrest": "https://crests.football-data.org/524.png"
-    },
-    {
-      "id": "575417",
-      "competition": "UEFA Champions League",
-      "home": "Bayern",
-      "away": "Slavia Praha",
-      "kickoff": "2026-12-08T20:00:00Z",
-      "homeElo": 1852,
-      "awayElo": 1403,
-      "homeCrest": "https://crests.football-data.org/5.png",
-      "awayCrest": "https://crests.football-data.org/930.png"
-    },
-    {
-      "id": "575418",
-      "competition": "UEFA Champions League",
-      "home": "Napoli",
-      "away": "Club Brugge",
-      "kickoff": "2026-12-08T20:00:00Z",
-      "homeElo": 1578,
-      "awayElo": 1575,
-      "homeCrest": "https://crests.football-data.org/113.png",
-      "awayCrest": "https://crests.football-data.org/851.png"
-    },
-    {
-      "id": "575419",
-      "competition": "UEFA Champions League",
-      "home": "Roma",
-      "away": "Sporting CP",
-      "kickoff": "2026-12-08T20:00:00Z",
-      "homeElo": 1696,
-      "awayElo": 1735,
-      "homeCrest": "https://crests.football-data.org/100.png",
-      "awayCrest": "https://crests.football-data.org/498.png"
-    },
-    {
-      "id": "575420",
-      "competition": "UEFA Champions League",
-      "home": "Man United",
-      "away": "RB Leipzig",
-      "kickoff": "2026-12-08T20:00:00Z",
-      "homeElo": 1554,
-      "awayElo": 1603,
-      "homeCrest": "https://crests.football-data.org/66.png",
-      "awayCrest": "https://crests.football-data.org/721.png"
-    },
     {
       "id": "575422",
       "competition": "UEFA Champions League",
@@ -136,6 +70,72 @@
       "awayElo": 1761,
       "homeCrest": "https://crests.football-data.org/64.png",
       "awayCrest": "https://crests.football-data.org/503.png"
+    },
+    {
+      "id": "575315",
+      "competition": "UEFA Champions League",
+      "home": "RC Lens",
+      "away": "Bodø/Glimt",
+      "kickoff": "2026-12-09T20:00:00Z",
+      "homeElo": 1528,
+      "awayElo": 1603,
+      "homeCrest": "https://crests.football-data.org/546.png",
+      "awayCrest": "https://crests.football-data.org/5721.png"
+    },
+    {
+      "id": "575322",
+      "competition": "UEFA Champions League",
+      "home": "Stuttgart",
+      "away": "Lille",
+      "kickoff": "2026-12-09T20:00:00Z",
+      "homeElo": 1567,
+      "awayElo": 1590,
+      "homeCrest": "https://crests.football-data.org/10.png",
+      "awayCrest": "https://crests.football-data.org/521.png"
+    },
+    {
+      "id": "575292",
+      "competition": "UEFA Champions League",
+      "home": "Bodø/Glimt",
+      "away": "Atleti",
+      "kickoff": "2027-01-19T17:45:00Z",
+      "homeElo": 1603,
+      "awayElo": 1676,
+      "homeCrest": "https://crests.football-data.org/5721.png",
+      "awayCrest": "https://crests.football-data.org/78.png"
+    },
+    {
+      "id": "575318",
+      "competition": "UEFA Champions League",
+      "home": "Galatasaray",
+      "away": "Feyenoord",
+      "kickoff": "2027-01-19T17:45:00Z",
+      "homeElo": 1592,
+      "awayElo": 1569,
+      "homeCrest": "https://crests.football-data.org/610.png",
+      "awayCrest": "https://crests.football-data.org/675.png"
+    },
+    {
+      "id": "575285",
+      "competition": "UEFA Champions League",
+      "home": "Inter",
+      "away": "Liverpool",
+      "kickoff": "2027-01-19T20:00:00Z",
+      "homeElo": 1765,
+      "awayElo": 1684,
+      "homeCrest": "https://crests.football-data.org/108.png",
+      "awayCrest": "https://crests.football-data.org/64.png"
+    },
+    {
+      "id": "575302",
+      "competition": "UEFA Champions League",
+      "home": "Stuttgart",
+      "away": "Club Brugge",
+      "kickoff": "2027-01-19T20:00:00Z",
+      "homeElo": 1567,
+      "awayElo": 1563,
+      "homeCrest": "https://crests.football-data.org/10.png",
+      "awayCrest": "https://crests.football-data.org/851.png"
     }
   ]
 }

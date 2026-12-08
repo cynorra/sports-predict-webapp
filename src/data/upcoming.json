@@ -1,71 +1,8 @@
 {
-  "generatedAt": "2026-12-08T06:10:01.818Z",
+  "generatedAt": "2026-12-08T23:39:06.749Z",
   "source": "SportAPI (sportapi.ai)",
   "days": 4,
   "matches": [
-    {
-      "id": 18955332,
-      "kickoff": "2026-12-08T17:45:00Z",
-      "league": "UEFA Champions League",
-      "home": "Viking",
-      "away": "Feyenoord"
-    },
-    {
-      "id": 18955333,
-      "kickoff": "2026-12-08T17:45:00Z",
-      "league": "UEFA Champions League",
-      "home": "Villarreal",
-      "away": "Sabah FK"
-    },
-    {
-      "id": 18955334,
-      "kickoff": "2026-12-08T20:00:00Z",
-      "league": "UEFA Champions League",
-      "home": "AEK Athens",
-      "away": "Galatasaray"
-    },
-    {
-      "id": 18955335,
-      "kickoff": "2026-12-08T20:00:00Z",
-      "league": "UEFA Champions League",
-      "home": "Aston Villa",
-      "away": "PSG"
-    },
-    {
-      "id": 18955336,
-      "kickoff": "2026-12-08T20:00:00Z",
-      "league": "UEFA Champions League",
-      "home": "Barcelona",
-      "away": "Man City"
-    },
-    {
-      "id": 18955337,
-      "kickoff": "2026-12-08T20:00:00Z",
-      "league": "UEFA Champions League",
-      "home": "Bayern Munich",
-      "away": "Slavia Prague"
-    },
-    {
-      "id": 18955338,
-      "kickoff": "2026-12-08T20:00:00Z",
-      "league": "UEFA Champions League",
-      "home": "Man Utd",
-      "away": "Leipzig"
-    },
-    {
-      "id": 18955339,
-      "kickoff": "2026-12-08T20:00:00Z",
-      "league": "UEFA Champions League",
-      "home": "Napoli",
-      "away": "Club Brugge"
-    },
-    {
-      "id": 18955340,
-      "kickoff": "2026-12-08T20:00:00Z",
-      "league": "UEFA Champions League",
-      "home": "Roma",
-      "away": "Sporting"
-    },
     {
       "id": 18994084,
       "kickoff": "2026-12-09T17:45:00Z",

@@ -1,8 +1,107 @@
 {
-  "generatedAt": "2026-12-08T06:10:00.905Z",
+  "generatedAt": "2026-12-08T23:39:05.593Z",
   "source": "SportAPI (sportapi.ai)",
   "days": 5,
   "matches": [
+    {
+      "id": 18955332,
+      "date": "2026-12-08",
+      "kickoff": "2026-12-08T17:45:00Z",
+      "league": "UEFA Champions League",
+      "home": "Viking",
+      "away": "Feyenoord",
+      "homeScore": 3,
+      "awayScore": 2,
+      "status": "FT"
+    },
+    {
+      "id": 18955333,
+      "date": "2026-12-08",
+      "kickoff": "2026-12-08T17:45:00Z",
+      "league": "UEFA Champions League",
+      "home": "Villarreal",
+      "away": "Sabah FK",
+      "homeScore": 4,
+      "awayScore": 2,
+      "status": "FT"
+    },
+    {
+      "id": 18955334,
+      "date": "2026-12-08",
+      "kickoff": "2026-12-08T20:00:00Z",
+      "league": "UEFA Champions League",
+      "home": "AEK Athens",
+      "away": "Galatasaray",
+      "homeScore": 3,
+      "awayScore": 3,
+      "status": "FT"
+    },
+    {
+      "id": 18955335,
+      "date": "2026-12-08",
+      "kickoff": "2026-12-08T20:00:00Z",
+      "league": "UEFA Champions League",
+      "home": "Aston Villa",
+      "away": "PSG",
+      "homeScore": 1,
+      "awayScore": 1,
+      "status": "FT"
+    },
+    {
+      "id": 18955336,
+      "date": "2026-12-08",
+      "kickoff": "2026-12-08T20:00:00Z",
+      "league": "UEFA Champions League",
+      "home": "Barcelona",
+      "away": "Man City",
+      "homeScore": 2,
+      "awayScore": 1,
+      "status": "FT"
+    },
+    {
+      "id": 18955337,
+      "date": "2026-12-08",
+      "kickoff": "2026-12-08T20:00:00Z",
+      "league": "UEFA Champions League",
+      "home": "Bayern Munich",
+      "away": "Slavia Prague",
+      "homeScore": 3,
+      "awayScore": 5,
+      "status": "FT"
+    },
+    {
+      "id": 18955338,
+      "date": "2026-12-08",
+      "kickoff": "2026-12-08T20:00:00Z",
+      "league": "UEFA Champions League",
+      "home": "Man Utd",
+      "away": "Leipzig",
+      "homeScore": 1,
+      "awayScore": 1,
+      "status": "FT"
+    },
+    {
+      "id": 18955339,
+      "date": "2026-12-08",
+      "kickoff": "2026-12-08T20:00:00Z",
+      "league": "UEFA Champions League",
+      "home": "Napoli",
+      "away": "Club Brugge",
+      "homeScore": 2,
+      "awayScore": 1,
+      "status": "FT"
+    },
+    {
+      "id": 18955340,
+      "date": "2026-12-08",
+      "kickoff": "2026-12-08T20:00:00Z",
+      "league": "UEFA Champions League",
+      "home": "Roma",
+      "away": "Sporting",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "FT"
+    },
     {
       "id": 18888926,
       "date": "2026-12-07",
