@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T23:39:05.593Z",
+  "generatedAt": "2026-12-09T18:04:46.351Z",
   "source": "SportAPI (sportapi.ai)",
   "days": 5,
   "matches": [
@@ -584,50 +584,6 @@
       "away": "Real Sociedad",
       "homeScore": 3,
       "awayScore": 1,
-      "status": "FT"
-    },
-    {
-      "id": 18840015,
-      "date": "2026-12-04",
-      "kickoff": "2026-12-04T19:45:00Z",
-      "league": "Italian Serie A",
-      "home": "Bologna",
-      "away": "Roma",
-      "homeScore": 1,
-      "awayScore": 0,
-      "status": "FT"
-    },
-    {
-      "id": 18840016,
-      "date": "2026-12-04",
-      "kickoff": "2026-12-04T19:45:00Z",
-      "league": "French Ligue 1",
-      "home": "Toulouse",
-      "away": "PSG",
-      "homeScore": 0,
-      "awayScore": 2,
-      "status": "FT"
-    },
-    {
-      "id": 18862571,
-      "date": "2026-12-04",
-      "kickoff": "2026-12-04T19:30:00Z",
-      "league": "German Bundesliga",
-      "home": "Bayern Munich",
-      "away": "Paderborn",
-      "homeScore": 1,
-      "awayScore": 0,
-      "status": "FT"
-    },
-    {
-      "id": 18888918,
-      "date": "2026-12-04",
-      "kickoff": "2026-12-04T20:00:00Z",
-      "league": "Spanish La Liga",
-      "home": "Alavés",
-      "away": "Espanyol",
-      "homeScore": 2,
-      "awayScore": 2,
       "status": "FT"
     }
   ]

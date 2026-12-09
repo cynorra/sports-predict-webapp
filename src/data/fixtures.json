@@ -1,32 +1,10 @@
 {
-  "generatedAt": "2026-12-08T23:39:03.875Z",
+  "generatedAt": "2026-12-09T18:04:45.107Z",
   "sources": [
     "football-data.org (results and fixtures)"
   ],
   "ratingMatches": 6108,
   "fixtures": [
-    {
-      "id": "575422",
-      "competition": "UEFA Champions League",
-      "home": "Real Betis",
-      "away": "Como 1907",
-      "kickoff": "2026-12-09T17:45:00Z",
-      "homeElo": 1652,
-      "awayElo": 1708,
-      "homeCrest": "https://crests.football-data.org/90.png",
-      "awayCrest": "https://crests.football-data.org/7397.png"
-    },
-    {
-      "id": "575423",
-      "competition": "UEFA Champions League",
-      "home": "Sl. Bratislava",
-      "away": "Shaktar",
-      "kickoff": "2026-12-09T17:45:00Z",
-      "homeElo": 1322,
-      "awayElo": 1460,
-      "homeCrest": "https://crests.football-data.org/7509.png",
-      "awayCrest": "https://crests.football-data.org/1887.png"
-    },
     {
       "id": "575280",
       "competition": "UEFA Champions League",
@@ -136,6 +114,28 @@
       "awayElo": 1563,
       "homeCrest": "https://crests.football-data.org/10.png",
       "awayCrest": "https://crests.football-data.org/851.png"
+    },
+    {
+      "id": "575303",
+      "competition": "UEFA Champions League",
+      "home": "Aston Villa",
+      "away": "Dortmund",
+      "kickoff": "2027-01-19T20:00:00Z",
+      "homeElo": 1622,
+      "awayElo": 1712,
+      "homeCrest": "https://crests.football-data.org/58.png",
+      "awayCrest": "https://crests.football-data.org/4.png"
+    },
+    {
+      "id": "575308",
+      "competition": "UEFA Champions League",
+      "home": "Porto",
+      "away": "Slavia Praha",
+      "kickoff": "2027-01-19T20:00:00Z",
+      "homeElo": 1761,
+      "awayElo": 1445,
+      "homeCrest": "https://crests.football-data.org/503.png",
+      "awayCrest": "https://crests.football-data.org/930.png"
     }
   ]
 }
