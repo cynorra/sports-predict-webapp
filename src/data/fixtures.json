@@ -1,84 +1,18 @@
 {
-  "generatedAt": "2026-12-09T18:04:45.107Z",
+  "generatedAt": "2026-12-10T07:43:48.868Z",
   "sources": [
     "football-data.org (results and fixtures)"
   ],
-  "ratingMatches": 6108,
+  "ratingMatches": 6118,
   "fixtures": [
-    {
-      "id": "575280",
-      "competition": "UEFA Champions League",
-      "home": "Arsenal",
-      "away": "Real Madrid",
-      "kickoff": "2026-12-09T20:00:00Z",
-      "homeElo": 1833,
-      "awayElo": 1819,
-      "homeCrest": "https://crests.football-data.org/57.png",
-      "awayCrest": "https://crests.football-data.org/86.png"
-    },
-    {
-      "id": "575286",
-      "competition": "UEFA Champions League",
-      "home": "Dortmund",
-      "away": "Inter",
-      "kickoff": "2026-12-09T20:00:00Z",
-      "homeElo": 1712,
-      "awayElo": 1765,
-      "homeCrest": "https://crests.football-data.org/4.png",
-      "awayCrest": "https://crests.football-data.org/108.png"
-    },
-    {
-      "id": "575290",
-      "competition": "UEFA Champions League",
-      "home": "PSV",
-      "away": "Atleti",
-      "kickoff": "2026-12-09T20:00:00Z",
-      "homeElo": 1723,
-      "awayElo": 1676,
-      "homeCrest": "https://crests.football-data.org/674.png",
-      "awayCrest": "https://crests.football-data.org/78.png"
-    },
-    {
-      "id": "575295",
-      "competition": "UEFA Champions League",
-      "home": "Liverpool",
-      "away": "Porto",
-      "kickoff": "2026-12-09T20:00:00Z",
-      "homeElo": 1684,
-      "awayElo": 1761,
-      "homeCrest": "https://crests.football-data.org/64.png",
-      "awayCrest": "https://crests.football-data.org/503.png"
-    },
-    {
-      "id": "575315",
-      "competition": "UEFA Champions League",
-      "home": "RC Lens",
-      "away": "Bodø/Glimt",
-      "kickoff": "2026-12-09T20:00:00Z",
-      "homeElo": 1528,
-      "awayElo": 1603,
-      "homeCrest": "https://crests.football-data.org/546.png",
-      "awayCrest": "https://crests.football-data.org/5721.png"
-    },
-    {
-      "id": "575322",
-      "competition": "UEFA Champions League",
-      "home": "Stuttgart",
-      "away": "Lille",
-      "kickoff": "2026-12-09T20:00:00Z",
-      "homeElo": 1567,
-      "awayElo": 1590,
-      "homeCrest": "https://crests.football-data.org/10.png",
-      "awayCrest": "https://crests.football-data.org/521.png"
-    },
     {
       "id": "575292",
       "competition": "UEFA Champions League",
       "home": "Bodø/Glimt",
       "away": "Atleti",
       "kickoff": "2027-01-19T17:45:00Z",
-      "homeElo": 1603,
-      "awayElo": 1676,
+      "homeElo": 1574,
+      "awayElo": 1680,
       "homeCrest": "https://crests.football-data.org/5721.png",
       "awayCrest": "https://crests.football-data.org/78.png"
     },
@@ -99,8 +33,8 @@
       "home": "Inter",
       "away": "Liverpool",
       "kickoff": "2027-01-19T20:00:00Z",
-      "homeElo": 1765,
-      "awayElo": 1684,
+      "homeElo": 1750,
+      "awayElo": 1670,
       "homeCrest": "https://crests.football-data.org/108.png",
       "awayCrest": "https://crests.football-data.org/64.png"
     },
@@ -110,7 +44,7 @@
       "home": "Stuttgart",
       "away": "Club Brugge",
       "kickoff": "2027-01-19T20:00:00Z",
-      "homeElo": 1567,
+      "homeElo": 1550,
       "awayElo": 1563,
       "homeCrest": "https://crests.football-data.org/10.png",
       "awayCrest": "https://crests.football-data.org/851.png"
@@ -122,7 +56,7 @@
       "away": "Dortmund",
       "kickoff": "2027-01-19T20:00:00Z",
       "homeElo": 1622,
-      "awayElo": 1712,
+      "awayElo": 1727,
       "homeCrest": "https://crests.football-data.org/58.png",
       "awayCrest": "https://crests.football-data.org/4.png"
     },
@@ -132,10 +66,76 @@
       "home": "Porto",
       "away": "Slavia Praha",
       "kickoff": "2027-01-19T20:00:00Z",
-      "homeElo": 1761,
+      "homeElo": 1775,
       "awayElo": 1445,
       "homeCrest": "https://crests.football-data.org/503.png",
       "awayCrest": "https://crests.football-data.org/930.png"
+    },
+    {
+      "id": "575321",
+      "competition": "UEFA Champions League",
+      "home": "Lille",
+      "away": "Sl. Bratislava",
+      "kickoff": "2027-01-19T20:00:00Z",
+      "homeElo": 1607,
+      "awayElo": 1301,
+      "homeCrest": "https://crests.football-data.org/521.png",
+      "awayCrest": "https://crests.football-data.org/7509.png"
+    },
+    {
+      "id": "575284",
+      "competition": "UEFA Champions League",
+      "home": "RC Lens",
+      "away": "Man City",
+      "kickoff": "2027-01-20T20:00:00Z",
+      "homeElo": 1557,
+      "awayElo": 1716,
+      "homeCrest": "https://crests.football-data.org/546.png",
+      "awayCrest": "https://crests.football-data.org/65.png"
+    },
+    {
+      "id": "575288",
+      "competition": "UEFA Champions League",
+      "home": "Sporting CP",
+      "away": "Barça",
+      "kickoff": "2027-01-20T20:00:00Z",
+      "homeElo": 1736,
+      "awayElo": 1871,
+      "homeCrest": "https://crests.football-data.org/498.png",
+      "awayCrest": "https://crests.football-data.org/81.png"
+    },
+    {
+      "id": "575294",
+      "competition": "UEFA Champions League",
+      "home": "Como 1907",
+      "away": "PSG",
+      "kickoff": "2027-01-20T20:00:00Z",
+      "homeElo": 1709,
+      "awayElo": 1890,
+      "homeCrest": "https://crests.football-data.org/7397.png",
+      "awayCrest": "https://crests.football-data.org/524.png"
+    },
+    {
+      "id": "575297",
+      "competition": "UEFA Champions League",
+      "home": "Real Betis",
+      "away": "Arsenal",
+      "kickoff": "2027-01-20T20:00:00Z",
+      "homeElo": 1651,
+      "awayElo": 1805,
+      "homeCrest": "https://crests.football-data.org/90.png",
+      "awayCrest": "https://crests.football-data.org/57.png"
+    },
+    {
+      "id": "575300",
+      "competition": "UEFA Champions League",
+      "home": "Man United",
+      "away": "Bayern",
+      "kickoff": "2027-01-20T20:00:00Z",
+      "homeElo": 1553,
+      "awayElo": 1809,
+      "homeCrest": "https://crests.football-data.org/66.png",
+      "awayCrest": "https://crests.football-data.org/5.png"
     }
   ]
 }
