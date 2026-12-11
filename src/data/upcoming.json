@@ -1,141 +1,8 @@
 {
-  "generatedAt": "2026-12-10T07:43:51.565Z",
+  "generatedAt": "2026-12-11T05:59:55.145Z",
   "source": "SportAPI (sportapi.ai)",
   "days": 4,
   "matches": [
-    {
-      "id": 19013249,
-      "kickoff": "2026-12-10T17:45:00Z",
-      "league": "UEFA Europa League",
-      "home": "AZ",
-      "away": "Sturm"
-    },
-    {
-      "id": 19013250,
-      "kickoff": "2026-12-10T17:45:00Z",
-      "league": "UEFA Europa League",
-      "home": "Anderlecht",
-      "away": "Hoffenheim"
-    },
-    {
-      "id": 19013251,
-      "kickoff": "2026-12-10T17:45:00Z",
-      "league": "UEFA Europa League",
-      "home": "Ararat-Armenia",
-      "away": "NEC"
-    },
-    {
-      "id": 19013252,
-      "kickoff": "2026-12-10T17:45:00Z",
-      "league": "UEFA Europa League",
-      "home": "Celje",
-      "away": "Olympiakos"
-    },
-    {
-      "id": 19013253,
-      "kickoff": "2026-12-10T17:45:00Z",
-      "league": "UEFA Europa League",
-      "home": "H Be'er Sheva",
-      "away": "Juventus"
-    },
-    {
-      "id": 19013254,
-      "kickoff": "2026-12-10T17:45:00Z",
-      "league": "UEFA Europa League",
-      "home": "Jagiellonia",
-      "away": "Crystal Palace"
-    },
-    {
-      "id": 19013255,
-      "kickoff": "2026-12-10T17:45:00Z",
-      "league": "UEFA Europa League",
-      "home": "Marseille",
-      "away": "Celta Vigo"
-    },
-    {
-      "id": 19013256,
-      "kickoff": "2026-12-10T17:45:00Z",
-      "league": "UEFA Europa League",
-      "home": "Omonia",
-      "away": "Celtic"
-    },
-    {
-      "id": 19013257,
-      "kickoff": "2026-12-10T17:45:00Z",
-      "league": "UEFA Europa League",
-      "home": "Rennes",
-      "away": "Dinamo Zagreb"
-    },
-    {
-      "id": 19013258,
-      "kickoff": "2026-12-10T20:00:00Z",
-      "league": "UEFA Europa League",
-      "home": "AC Milan",
-      "away": "Sunderland"
-    },
-    {
-      "id": 19013259,
-      "kickoff": "2026-12-10T20:00:00Z",
-      "league": "UEFA Europa League",
-      "home": "Leverkusen",
-      "away": "Beşiktaş"
-    },
-    {
-      "id": 19013260,
-      "kickoff": "2026-12-10T20:00:00Z",
-      "league": "UEFA Europa League",
-      "home": "Benfica",
-      "away": "OFI"
-    },
-    {
-      "id": 19013261,
-      "kickoff": "2026-12-10T20:00:00Z",
-      "league": "UEFA Europa League",
-      "home": "Bournemouth",
-      "away": "Plzeň"
-    },
-    {
-      "id": 19013262,
-      "kickoff": "2026-12-10T20:00:00Z",
-      "league": "UEFA Europa League",
-      "home": "Lech",
-      "away": "Ferencváros"
-    },
-    {
-      "id": 19013263,
-      "kickoff": "2026-12-10T20:00:00Z",
-      "league": "UEFA Europa League",
-      "home": "Levski Sofia",
-      "away": "Lillestrøm"
-    },
-    {
-      "id": 19013264,
-      "kickoff": "2026-12-10T20:00:00Z",
-      "league": "UEFA Europa League",
-      "home": "Lyon",
-      "away": "R. Union SG"
-    },
-    {
-      "id": 19013265,
-      "kickoff": "2026-12-10T20:00:00Z",
-      "league": "UEFA Europa League",
-      "home": "Real Sociedad",
-      "away": "Torreense"
-    },
-    {
-      "id": 19013266,
-      "kickoff": "2026-12-10T20:00:00Z",
-      "league": "UEFA Europa League",
-      "home": "RB Salzburg",
-      "away": "Sparta Prague"
-    },
-    {
-      "id": 19768521,
-      "kickoff": "2026-12-11T02:00:00Z",
-      "league": "Liga MX",
-      "home": "Cruz Azul",
-      "away": "Chivas"
-    },
     {
       "id": 19035031,
       "kickoff": "2026-12-11T19:30:00Z",
@@ -597,6 +464,48 @@
       "league": "Portuguese Primeira Liga",
       "home": "Porto",
       "away": "Estrela"
+    },
+    {
+      "id": 19769043,
+      "kickoff": "2026-12-14T02:07:00Z",
+      "league": "Liga MX",
+      "home": "Chivas",
+      "away": "Cruz Azul"
+    },
+    {
+      "id": 19099180,
+      "kickoff": "2026-12-14T17:30:00Z",
+      "league": "Italian Serie A",
+      "home": "Atalanta",
+      "away": "Genoa"
+    },
+    {
+      "id": 19099181,
+      "kickoff": "2026-12-14T19:45:00Z",
+      "league": "Italian Serie A",
+      "home": "Juventus",
+      "away": "Monza"
+    },
+    {
+      "id": 19076239,
+      "kickoff": "2026-12-14T20:00:00Z",
+      "league": "Spanish La Liga",
+      "home": "Espanyol",
+      "away": "Celta Vigo"
+    },
+    {
+      "id": 19099188,
+      "kickoff": "2026-12-14T20:00:00Z",
+      "league": "Premier League",
+      "home": "Hull",
+      "away": "Spurs"
+    },
+    {
+      "id": 19099186,
+      "kickoff": "2026-12-14T20:15:00Z",
+      "league": "Portuguese Primeira Liga",
+      "home": "Benfica",
+      "away": "Braga"
     }
   ]
 }
