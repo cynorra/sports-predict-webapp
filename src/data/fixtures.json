@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-10T07:43:48.868Z",
+  "generatedAt": "2026-12-13T04:42:26.412Z",
   "sources": [
     "football-data.org (results and fixtures)"
   ],
-  "ratingMatches": 6118,
+  "ratingMatches": 6146,
   "fixtures": [
     {
       "id": "575292",
@@ -34,7 +34,7 @@
       "away": "Liverpool",
       "kickoff": "2027-01-19T20:00:00Z",
       "homeElo": 1750,
-      "awayElo": 1670,
+      "awayElo": 1666,
       "homeCrest": "https://crests.football-data.org/108.png",
       "awayCrest": "https://crests.football-data.org/64.png"
     },
@@ -44,7 +44,7 @@
       "home": "Stuttgart",
       "away": "Club Brugge",
       "kickoff": "2027-01-19T20:00:00Z",
-      "homeElo": 1550,
+      "homeElo": 1554,
       "awayElo": 1563,
       "homeCrest": "https://crests.football-data.org/10.png",
       "awayCrest": "https://crests.football-data.org/851.png"
@@ -56,7 +56,7 @@
       "away": "Dortmund",
       "kickoff": "2027-01-19T20:00:00Z",
       "homeElo": 1622,
-      "awayElo": 1727,
+      "awayElo": 1732,
       "homeCrest": "https://crests.football-data.org/58.png",
       "awayCrest": "https://crests.football-data.org/4.png"
     },
@@ -88,8 +88,8 @@
       "home": "RC Lens",
       "away": "Man City",
       "kickoff": "2027-01-20T20:00:00Z",
-      "homeElo": 1557,
-      "awayElo": 1716,
+      "homeElo": 1568,
+      "awayElo": 1711,
       "homeCrest": "https://crests.football-data.org/546.png",
       "awayCrest": "https://crests.football-data.org/65.png"
     },
@@ -100,7 +100,7 @@
       "away": "Barça",
       "kickoff": "2027-01-20T20:00:00Z",
       "homeElo": 1736,
-      "awayElo": 1871,
+      "awayElo": 1875,
       "homeCrest": "https://crests.football-data.org/498.png",
       "awayCrest": "https://crests.football-data.org/81.png"
     },
@@ -110,8 +110,8 @@
       "home": "Como 1907",
       "away": "PSG",
       "kickoff": "2027-01-20T20:00:00Z",
-      "homeElo": 1709,
-      "awayElo": 1890,
+      "homeElo": 1713,
+      "awayElo": 1893,
       "homeCrest": "https://crests.football-data.org/7397.png",
       "awayCrest": "https://crests.football-data.org/524.png"
     },
@@ -121,7 +121,7 @@
       "home": "Real Betis",
       "away": "Arsenal",
       "kickoff": "2027-01-20T20:00:00Z",
-      "homeElo": 1651,
+      "homeElo": 1646,
       "awayElo": 1805,
       "homeCrest": "https://crests.football-data.org/90.png",
       "awayCrest": "https://crests.football-data.org/57.png"
