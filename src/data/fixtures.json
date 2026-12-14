@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-13T04:42:26.412Z",
+  "generatedAt": "2026-12-14T03:52:56.861Z",
   "sources": [
     "football-data.org (results and fixtures)"
   ],
-  "ratingMatches": 6146,
+  "ratingMatches": 6178,
   "fixtures": [
     {
       "id": "575292",
@@ -12,7 +12,7 @@
       "away": "Atleti",
       "kickoff": "2027-01-19T17:45:00Z",
       "homeElo": 1574,
-      "awayElo": 1680,
+      "awayElo": 1674,
       "homeCrest": "https://crests.football-data.org/5721.png",
       "awayCrest": "https://crests.football-data.org/78.png"
     },
@@ -23,7 +23,7 @@
       "away": "Feyenoord",
       "kickoff": "2027-01-19T17:45:00Z",
       "homeElo": 1592,
-      "awayElo": 1569,
+      "awayElo": 1558,
       "homeCrest": "https://crests.football-data.org/610.png",
       "awayCrest": "https://crests.football-data.org/675.png"
     },
@@ -33,7 +33,7 @@
       "home": "Inter",
       "away": "Liverpool",
       "kickoff": "2027-01-19T20:00:00Z",
-      "homeElo": 1750,
+      "homeElo": 1742,
       "awayElo": 1666,
       "homeCrest": "https://crests.football-data.org/108.png",
       "awayCrest": "https://crests.football-data.org/64.png"
@@ -55,7 +55,7 @@
       "home": "Aston Villa",
       "away": "Dortmund",
       "kickoff": "2027-01-19T20:00:00Z",
-      "homeElo": 1622,
+      "homeElo": 1638,
       "awayElo": 1732,
       "homeCrest": "https://crests.football-data.org/58.png",
       "awayCrest": "https://crests.football-data.org/4.png"
@@ -66,7 +66,7 @@
       "home": "Porto",
       "away": "Slavia Praha",
       "kickoff": "2027-01-19T20:00:00Z",
-      "homeElo": 1775,
+      "homeElo": 1777,
       "awayElo": 1445,
       "homeCrest": "https://crests.football-data.org/503.png",
       "awayCrest": "https://crests.football-data.org/930.png"
@@ -77,7 +77,7 @@
       "home": "Lille",
       "away": "Sl. Bratislava",
       "kickoff": "2027-01-19T20:00:00Z",
-      "homeElo": 1607,
+      "homeElo": 1591,
       "awayElo": 1301,
       "homeCrest": "https://crests.football-data.org/521.png",
       "awayCrest": "https://crests.football-data.org/7509.png"
@@ -99,7 +99,7 @@
       "home": "Sporting CP",
       "away": "Barça",
       "kickoff": "2027-01-20T20:00:00Z",
-      "homeElo": 1736,
+      "homeElo": 1747,
       "awayElo": 1875,
       "homeCrest": "https://crests.football-data.org/498.png",
       "awayCrest": "https://crests.football-data.org/81.png"
@@ -122,7 +122,7 @@
       "away": "Arsenal",
       "kickoff": "2027-01-20T20:00:00Z",
       "homeElo": 1646,
-      "awayElo": 1805,
+      "awayElo": 1812,
       "homeCrest": "https://crests.football-data.org/90.png",
       "awayCrest": "https://crests.football-data.org/57.png"
     },
@@ -132,8 +132,8 @@
       "home": "Man United",
       "away": "Bayern",
       "kickoff": "2027-01-20T20:00:00Z",
-      "homeElo": 1553,
-      "awayElo": 1809,
+      "homeElo": 1542,
+      "awayElo": 1785,
       "homeCrest": "https://crests.football-data.org/66.png",
       "awayCrest": "https://crests.football-data.org/5.png"
     }
