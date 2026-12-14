@@ -1,8 +1,19 @@
 {
-  "generatedAt": "2026-12-14T03:52:58.786Z",
+  "generatedAt": "2026-12-14T21:13:44.136Z",
   "source": "SportAPI (sportapi.ai)",
   "days": 5,
   "matches": [
+    {
+      "id": 19099180,
+      "date": "2026-12-14",
+      "kickoff": "2026-12-14T17:30:00Z",
+      "league": "Italian Serie A",
+      "home": "Atalanta",
+      "away": "Genoa",
+      "homeScore": 3,
+      "awayScore": 0,
+      "status": "FT"
+    },
     {
       "id": 19076236,
       "date": "2026-12-13",

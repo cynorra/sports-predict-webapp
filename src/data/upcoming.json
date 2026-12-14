@@ -1,42 +1,6 @@
 {
-  "generatedAt": "2026-12-14T03:52:59.823Z",
+  "generatedAt": "2026-12-14T21:13:45.138Z",
   "source": "SportAPI (sportapi.ai)",
   "days": 4,
-  "matches": [
-    {
-      "id": 19099180,
-      "kickoff": "2026-12-14T17:30:00Z",
-      "league": "Italian Serie A",
-      "home": "Atalanta",
-      "away": "Genoa"
-    },
-    {
-      "id": 19099181,
-      "kickoff": "2026-12-14T19:45:00Z",
-      "league": "Italian Serie A",
-      "home": "Juventus",
-      "away": "Monza"
-    },
-    {
-      "id": 19076239,
-      "kickoff": "2026-12-14T20:00:00Z",
-      "league": "Spanish La Liga",
-      "home": "Espanyol",
-      "away": "Celta Vigo"
-    },
-    {
-      "id": 19099188,
-      "kickoff": "2026-12-14T20:00:00Z",
-      "league": "Premier League",
-      "home": "Hull",
-      "away": "Spurs"
-    },
-    {
-      "id": 19099186,
-      "kickoff": "2026-12-14T20:15:00Z",
-      "league": "Portuguese Primeira Liga",
-      "home": "Benfica",
-      "away": "Braga"
-    }
-  ]
+  "matches": []
 }
