@@ -1,15 +1,8 @@
 {
-  "generatedAt": "2026-12-18T10:40:28.035Z",
+  "generatedAt": "2026-12-18T17:45:59.466Z",
   "source": "SportAPI (sportapi.ai)",
   "days": 4,
   "matches": [
-    {
-      "id": 19196422,
-      "kickoff": "2026-12-18T17:30:00Z",
-      "league": "Italian Serie A",
-      "home": "Frosinone",
-      "away": "Lazio"
-    },
     {
       "id": 19196425,
       "kickoff": "2026-12-18T19:00:00Z",
