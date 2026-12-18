@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T00:21:33.124Z",
+  "generatedAt": "2026-12-18T10:40:28.035Z",
   "source": "SportAPI (sportapi.ai)",
   "days": 4,
   "matches": [
@@ -408,6 +408,34 @@
       "league": "Portuguese Primeira Liga",
       "home": "Santa Clara",
       "away": "Vitória SC"
+    },
+    {
+      "id": 19235464,
+      "kickoff": "2026-12-21T18:45:00Z",
+      "league": "Portuguese Primeira Liga",
+      "home": "Rio Ave",
+      "away": "Benfica"
+    },
+    {
+      "id": 19235429,
+      "kickoff": "2026-12-21T20:00:00Z",
+      "league": "Spanish La Liga",
+      "home": "Athletic",
+      "away": "Betis"
+    },
+    {
+      "id": 19259951,
+      "kickoff": "2026-12-21T20:00:00Z",
+      "league": "Premier League",
+      "home": "Chelsea",
+      "away": "Aston Villa"
+    },
+    {
+      "id": 19235462,
+      "kickoff": "2026-12-21T20:45:00Z",
+      "league": "Portuguese Primeira Liga",
+      "home": "Famalicão",
+      "away": "Porto"
     }
   ]
 }
