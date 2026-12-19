@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-14T03:52:56.861Z",
+  "generatedAt": "2026-12-19T10:11:18.892Z",
   "sources": [
     "football-data.org (results and fixtures)"
   ],
-  "ratingMatches": 6178,
+  "ratingMatches": 6187,
   "fixtures": [
     {
       "id": "575292",
@@ -33,7 +33,7 @@
       "home": "Inter",
       "away": "Liverpool",
       "kickoff": "2027-01-19T20:00:00Z",
-      "homeElo": 1742,
+      "homeElo": 1749,
       "awayElo": 1666,
       "homeCrest": "https://crests.football-data.org/108.png",
       "awayCrest": "https://crests.football-data.org/64.png"
@@ -133,7 +133,7 @@
       "away": "Bayern",
       "kickoff": "2027-01-20T20:00:00Z",
       "homeElo": 1542,
-      "awayElo": 1785,
+      "awayElo": 1788,
       "homeCrest": "https://crests.football-data.org/66.png",
       "awayCrest": "https://crests.football-data.org/5.png"
     }
