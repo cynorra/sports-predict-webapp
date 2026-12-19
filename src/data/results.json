@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T17:12:38.652Z",
+  "generatedAt": "2026-12-19T21:29:40.826Z",
   "source": "SportAPI (sportapi.ai)",
   "days": 5,
   "matches": [
@@ -48,6 +48,17 @@
       "status": "FT"
     },
     {
+      "id": 19216269,
+      "date": "2026-12-19",
+      "kickoff": "2026-12-19T17:30:00Z",
+      "league": "German Bundesliga",
+      "home": "Leipzig",
+      "away": "Dortmund",
+      "homeScore": 2,
+      "awayScore": 0,
+      "status": "FT"
+    },
+    {
       "id": 19216270,
       "date": "2026-12-19",
       "kickoff": "2026-12-19T14:00:00Z",
@@ -55,6 +66,17 @@
       "home": "Sassuolo",
       "away": "Parma",
       "homeScore": 4,
+      "awayScore": 1,
+      "status": "FT"
+    },
+    {
+      "id": 19216271,
+      "date": "2026-12-19",
+      "kickoff": "2026-12-19T17:00:00Z",
+      "league": "Italian Serie A",
+      "home": "AC Milan",
+      "away": "Como",
+      "homeScore": 1,
       "awayScore": 1,
       "status": "FT"
     },
@@ -100,6 +122,28 @@
       "away": "Hull",
       "homeScore": 2,
       "awayScore": 1,
+      "status": "FT"
+    },
+    {
+      "id": 19216298,
+      "date": "2026-12-19",
+      "kickoff": "2026-12-19T17:30:00Z",
+      "league": "Premier League",
+      "home": "Liverpool",
+      "away": "Spurs",
+      "homeScore": 2,
+      "awayScore": 1,
+      "status": "FT"
+    },
+    {
+      "id": 19235434,
+      "date": "2026-12-19",
+      "kickoff": "2026-12-19T17:30:00Z",
+      "league": "Spanish La Liga",
+      "home": "Osasuna",
+      "away": "Villarreal",
+      "homeScore": 1,
+      "awayScore": 3,
       "status": "FT"
     },
     {

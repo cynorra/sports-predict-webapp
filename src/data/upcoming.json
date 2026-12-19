@@ -1,71 +1,8 @@
 {
-  "generatedAt": "2026-12-19T17:12:40.053Z",
+  "generatedAt": "2026-12-19T21:29:42.188Z",
   "source": "SportAPI (sportapi.ai)",
   "days": 4,
   "matches": [
-    {
-      "id": 19216269,
-      "kickoff": "2026-12-19T17:30:00Z",
-      "league": "German Bundesliga",
-      "home": "Leipzig",
-      "away": "Dortmund"
-    },
-    {
-      "id": 19216298,
-      "kickoff": "2026-12-19T17:30:00Z",
-      "league": "Premier League",
-      "home": "Liverpool",
-      "away": "Spurs"
-    },
-    {
-      "id": 19235434,
-      "kickoff": "2026-12-19T17:30:00Z",
-      "league": "Spanish La Liga",
-      "home": "Osasuna",
-      "away": "Villarreal"
-    },
-    {
-      "id": 19216283,
-      "kickoff": "2026-12-19T17:45:00Z",
-      "league": "Dutch Eredivisie",
-      "home": "Fortuna",
-      "away": "Sparta"
-    },
-    {
-      "id": 19235459,
-      "kickoff": "2026-12-19T18:00:00Z",
-      "league": "Portuguese Primeira Liga",
-      "home": "Alverca",
-      "away": "Gil Vicente"
-    },
-    {
-      "id": 19216272,
-      "kickoff": "2026-12-19T19:45:00Z",
-      "league": "Italian Serie A",
-      "home": "Roma",
-      "away": "Juventus"
-    },
-    {
-      "id": 19216284,
-      "kickoff": "2026-12-19T20:00:00Z",
-      "league": "Dutch Eredivisie",
-      "home": "Utrecht",
-      "away": "Heerenveen"
-    },
-    {
-      "id": 19235430,
-      "kickoff": "2026-12-19T20:00:00Z",
-      "league": "Spanish La Liga",
-      "home": "Barcelona",
-      "away": "Real Sociedad"
-    },
-    {
-      "id": 19235460,
-      "kickoff": "2026-12-19T20:30:00Z",
-      "league": "Portuguese Primeira Liga",
-      "home": "Arouca",
-      "away": "Casa Pia"
-    },
     {
       "id": 19235450,
       "kickoff": "2026-12-20T11:15:00Z",
