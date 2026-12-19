@@ -1,8 +1,129 @@
 {
-  "generatedAt": "2026-12-19T10:11:20.340Z",
+  "generatedAt": "2026-12-19T17:12:38.652Z",
   "source": "SportAPI (sportapi.ai)",
   "days": 5,
   "matches": [
+    {
+      "id": 19216265,
+      "date": "2026-12-19",
+      "kickoff": "2026-12-19T14:30:00Z",
+      "league": "German Bundesliga",
+      "home": "Augsburg",
+      "away": "Paderborn",
+      "homeScore": 3,
+      "awayScore": 2,
+      "status": "FT"
+    },
+    {
+      "id": 19216266,
+      "date": "2026-12-19",
+      "kickoff": "2026-12-19T14:30:00Z",
+      "league": "German Bundesliga",
+      "home": "Leverkusen",
+      "away": "Frankfurt",
+      "homeScore": 4,
+      "awayScore": 1,
+      "status": "FT"
+    },
+    {
+      "id": 19216267,
+      "date": "2026-12-19",
+      "kickoff": "2026-12-19T14:30:00Z",
+      "league": "German Bundesliga",
+      "home": "Elversberg",
+      "away": "Hamburg",
+      "homeScore": 1,
+      "awayScore": 1,
+      "status": "FT"
+    },
+    {
+      "id": 19216268,
+      "date": "2026-12-19",
+      "kickoff": "2026-12-19T14:30:00Z",
+      "league": "German Bundesliga",
+      "home": "Mainz 05",
+      "away": "Köln",
+      "homeScore": 2,
+      "awayScore": 2,
+      "status": "FT"
+    },
+    {
+      "id": 19216270,
+      "date": "2026-12-19",
+      "kickoff": "2026-12-19T14:00:00Z",
+      "league": "Italian Serie A",
+      "home": "Sassuolo",
+      "away": "Parma",
+      "homeScore": 4,
+      "awayScore": 1,
+      "status": "FT"
+    },
+    {
+      "id": 19216294,
+      "date": "2026-12-19",
+      "kickoff": "2026-12-19T12:30:00Z",
+      "league": "Premier League",
+      "home": "Brentford",
+      "away": "Newcastle",
+      "homeScore": 1,
+      "awayScore": 4,
+      "status": "FT"
+    },
+    {
+      "id": 19216295,
+      "date": "2026-12-19",
+      "kickoff": "2026-12-19T15:00:00Z",
+      "league": "Premier League",
+      "home": "Bournemouth",
+      "away": "Coventry",
+      "homeScore": 1,
+      "awayScore": 1,
+      "status": "FT"
+    },
+    {
+      "id": 19216296,
+      "date": "2026-12-19",
+      "kickoff": "2026-12-19T15:00:00Z",
+      "league": "Premier League",
+      "home": "Leeds",
+      "away": "Fulham",
+      "homeScore": 3,
+      "awayScore": 0,
+      "status": "FT"
+    },
+    {
+      "id": 19216297,
+      "date": "2026-12-19",
+      "kickoff": "2026-12-19T15:00:00Z",
+      "league": "Premier League",
+      "home": "Man City",
+      "away": "Hull",
+      "homeScore": 2,
+      "awayScore": 1,
+      "status": "FT"
+    },
+    {
+      "id": 19235436,
+      "date": "2026-12-19",
+      "kickoff": "2026-12-19T13:00:00Z",
+      "league": "Spanish La Liga",
+      "home": "Sevilla",
+      "away": "Santander",
+      "homeScore": 4,
+      "awayScore": 0,
+      "status": "FT"
+    },
+    {
+      "id": 19235437,
+      "date": "2026-12-19",
+      "kickoff": "2026-12-19T15:15:00Z",
+      "league": "Spanish La Liga",
+      "home": "Valencia",
+      "away": "Espanyol",
+      "homeScore": 0,
+      "awayScore": 2,
+      "status": "FT"
+    },
     {
       "id": 19196421,
       "date": "2026-12-18",
