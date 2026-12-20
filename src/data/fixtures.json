@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-19T10:11:18.892Z",
+  "generatedAt": "2026-12-20T10:15:52.580Z",
   "sources": [
     "football-data.org (results and fixtures)"
   ],
-  "ratingMatches": 6187,
+  "ratingMatches": 6206,
   "fixtures": [
     {
       "id": "575292",
@@ -34,7 +34,7 @@
       "away": "Liverpool",
       "kickoff": "2027-01-19T20:00:00Z",
       "homeElo": 1749,
-      "awayElo": 1666,
+      "awayElo": 1671,
       "homeCrest": "https://crests.football-data.org/108.png",
       "awayCrest": "https://crests.football-data.org/64.png"
     },
@@ -56,7 +56,7 @@
       "away": "Dortmund",
       "kickoff": "2027-01-19T20:00:00Z",
       "homeElo": 1638,
-      "awayElo": 1732,
+      "awayElo": 1713,
       "homeCrest": "https://crests.football-data.org/58.png",
       "awayCrest": "https://crests.football-data.org/4.png"
     },
@@ -89,7 +89,7 @@
       "away": "Man City",
       "kickoff": "2027-01-20T20:00:00Z",
       "homeElo": 1568,
-      "awayElo": 1711,
+      "awayElo": 1715,
       "homeCrest": "https://crests.football-data.org/546.png",
       "awayCrest": "https://crests.football-data.org/65.png"
     },
@@ -100,7 +100,7 @@
       "away": "Barça",
       "kickoff": "2027-01-20T20:00:00Z",
       "homeElo": 1747,
-      "awayElo": 1875,
+      "awayElo": 1877,
       "homeCrest": "https://crests.football-data.org/498.png",
       "awayCrest": "https://crests.football-data.org/81.png"
     },

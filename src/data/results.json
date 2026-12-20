@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T21:29:40.826Z",
+  "generatedAt": "2026-12-20T10:15:54.800Z",
   "source": "SportAPI (sportapi.ai)",
   "days": 5,
   "matches": [
@@ -81,6 +81,17 @@
       "status": "FT"
     },
     {
+      "id": 19216272,
+      "date": "2026-12-19",
+      "kickoff": "2026-12-19T19:45:00Z",
+      "league": "Italian Serie A",
+      "home": "Roma",
+      "away": "Juventus",
+      "homeScore": 0,
+      "awayScore": 3,
+      "status": "FT"
+    },
+    {
       "id": 19216294,
       "date": "2026-12-19",
       "kickoff": "2026-12-19T12:30:00Z",
@@ -133,6 +144,17 @@
       "away": "Spurs",
       "homeScore": 2,
       "awayScore": 1,
+      "status": "FT"
+    },
+    {
+      "id": 19235430,
+      "date": "2026-12-19",
+      "kickoff": "2026-12-19T20:00:00Z",
+      "league": "Spanish La Liga",
+      "home": "Barcelona",
+      "away": "Real Sociedad",
+      "homeScore": 3,
+      "awayScore": 0,
       "status": "FT"
     },
     {
