@@ -1,8 +1,107 @@
 {
-  "generatedAt": "2026-12-20T10:15:54.800Z",
+  "generatedAt": "2026-12-20T17:24:43.437Z",
   "source": "SportAPI (sportapi.ai)",
   "days": 5,
   "matches": [
+    {
+      "id": 19235431,
+      "date": "2026-12-20",
+      "kickoff": "2026-12-20T15:15:00Z",
+      "league": "Spanish La Liga",
+      "home": "Celta Vigo",
+      "away": "Atlético",
+      "homeScore": 0,
+      "awayScore": 2,
+      "status": "FT"
+    },
+    {
+      "id": 19235435,
+      "date": "2026-12-20",
+      "kickoff": "2026-12-20T13:00:00Z",
+      "league": "Spanish La Liga",
+      "home": "Rayo",
+      "away": "Málaga",
+      "homeScore": 3,
+      "awayScore": 2,
+      "status": "FT"
+    },
+    {
+      "id": 19235438,
+      "date": "2026-12-20",
+      "kickoff": "2026-12-20T14:30:00Z",
+      "league": "German Bundesliga",
+      "home": "Freiburg",
+      "away": "Stuttgart",
+      "homeScore": 2,
+      "awayScore": 1,
+      "status": "FT"
+    },
+    {
+      "id": 19235441,
+      "date": "2026-12-20",
+      "kickoff": "2026-12-20T11:30:00Z",
+      "league": "Italian Serie A",
+      "home": "Fiorentina",
+      "away": "Bologna",
+      "homeScore": 1,
+      "awayScore": 3,
+      "status": "FT"
+    },
+    {
+      "id": 19235442,
+      "date": "2026-12-20",
+      "kickoff": "2026-12-20T14:00:00Z",
+      "league": "Italian Serie A",
+      "home": "Torino",
+      "away": "Cagliari",
+      "homeScore": 1,
+      "awayScore": 0,
+      "status": "FT"
+    },
+    {
+      "id": 19235443,
+      "date": "2026-12-20",
+      "kickoff": "2026-12-20T14:00:00Z",
+      "league": "Italian Serie A",
+      "home": "Venezia",
+      "away": "Monza",
+      "homeScore": 1,
+      "awayScore": 2,
+      "status": "FT"
+    },
+    {
+      "id": 19235474,
+      "date": "2026-12-20",
+      "kickoff": "2026-12-20T14:00:00Z",
+      "league": "Premier League",
+      "home": "Brighton",
+      "away": "Ipswich",
+      "homeScore": 4,
+      "awayScore": 0,
+      "status": "FT"
+    },
+    {
+      "id": 19235475,
+      "date": "2026-12-20",
+      "kickoff": "2026-12-20T14:00:00Z",
+      "league": "Premier League",
+      "home": "Nottm Forest",
+      "away": "Everton",
+      "homeScore": 2,
+      "awayScore": 1,
+      "status": "FT"
+    },
+    {
+      "id": 19235476,
+      "date": "2026-12-20",
+      "kickoff": "2026-12-20T14:00:00Z",
+      "league": "Premier League",
+      "home": "Sunderland",
+      "away": "Crystal Palace",
+      "homeScore": 2,
+      "awayScore": 2,
+      "status": "FT"
+    },
     {
       "id": 19216265,
       "date": "2026-12-19",
