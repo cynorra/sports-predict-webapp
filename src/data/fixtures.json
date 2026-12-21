@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-20T10:15:52.580Z",
+  "generatedAt": "2026-12-21T12:01:08.014Z",
   "sources": [
     "football-data.org (results and fixtures)"
   ],
-  "ratingMatches": 6206,
+  "ratingMatches": 6234,
   "fixtures": [
     {
       "id": "575292",
@@ -12,7 +12,7 @@
       "away": "Atleti",
       "kickoff": "2027-01-19T17:45:00Z",
       "homeElo": 1574,
-      "awayElo": 1674,
+      "awayElo": 1684,
       "homeCrest": "https://crests.football-data.org/5721.png",
       "awayCrest": "https://crests.football-data.org/78.png"
     },
@@ -23,7 +23,7 @@
       "away": "Feyenoord",
       "kickoff": "2027-01-19T17:45:00Z",
       "homeElo": 1592,
-      "awayElo": 1558,
+      "awayElo": 1542,
       "homeCrest": "https://crests.football-data.org/610.png",
       "awayCrest": "https://crests.football-data.org/675.png"
     },
@@ -44,7 +44,7 @@
       "home": "Stuttgart",
       "away": "Club Brugge",
       "kickoff": "2027-01-19T20:00:00Z",
-      "homeElo": 1554,
+      "homeElo": 1547,
       "awayElo": 1563,
       "homeCrest": "https://crests.football-data.org/10.png",
       "awayCrest": "https://crests.football-data.org/851.png"
@@ -122,7 +122,7 @@
       "away": "Arsenal",
       "kickoff": "2027-01-20T20:00:00Z",
       "homeElo": 1646,
-      "awayElo": 1812,
+      "awayElo": 1814,
       "homeCrest": "https://crests.football-data.org/90.png",
       "awayCrest": "https://crests.football-data.org/57.png"
     },
@@ -132,7 +132,7 @@
       "home": "Man United",
       "away": "Bayern",
       "kickoff": "2027-01-20T20:00:00Z",
-      "homeElo": 1542,
+      "homeElo": 1539,
       "awayElo": 1788,
       "homeCrest": "https://crests.football-data.org/66.png",
       "awayCrest": "https://crests.football-data.org/5.png"

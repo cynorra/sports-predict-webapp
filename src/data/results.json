@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T21:46:38.085Z",
+  "generatedAt": "2026-12-21T12:01:09.948Z",
   "source": "SportAPI (sportapi.ai)",
   "days": 5,
   "matches": [
@@ -23,6 +23,17 @@
       "away": "Atlético",
       "homeScore": 0,
       "awayScore": 2,
+      "status": "FT"
+    },
+    {
+      "id": 19235432,
+      "date": "2026-12-20",
+      "kickoff": "2026-12-20T20:00:00Z",
+      "league": "Spanish La Liga",
+      "home": "Deportivo",
+      "away": "Real Madrid",
+      "homeScore": 0,
+      "awayScore": 3,
       "status": "FT"
     },
     {
