@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-21T12:01:08.014Z",
+  "generatedAt": "2026-12-22T11:49:46.007Z",
   "sources": [
     "football-data.org (results and fixtures)"
   ],
-  "ratingMatches": 6234,
+  "ratingMatches": 6238,
   "fixtures": [
     {
       "id": "575292",
@@ -55,7 +55,7 @@
       "home": "Aston Villa",
       "away": "Dortmund",
       "kickoff": "2027-01-19T20:00:00Z",
-      "homeElo": 1638,
+      "homeElo": 1653,
       "awayElo": 1713,
       "homeCrest": "https://crests.football-data.org/58.png",
       "awayCrest": "https://crests.football-data.org/4.png"
@@ -66,7 +66,7 @@
       "home": "Porto",
       "away": "Slavia Praha",
       "kickoff": "2027-01-19T20:00:00Z",
-      "homeElo": 1777,
+      "homeElo": 1782,
       "awayElo": 1445,
       "homeCrest": "https://crests.football-data.org/503.png",
       "awayCrest": "https://crests.football-data.org/930.png"
@@ -121,7 +121,7 @@
       "home": "Real Betis",
       "away": "Arsenal",
       "kickoff": "2027-01-20T20:00:00Z",
-      "homeElo": 1646,
+      "homeElo": 1634,
       "awayElo": 1814,
       "homeCrest": "https://crests.football-data.org/90.png",
       "awayCrest": "https://crests.football-data.org/57.png"
