@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-22T11:49:46.007Z",
+  "generatedAt": "2026-12-23T11:40:05.120Z",
   "sources": [
     "football-data.org (results and fixtures)"
   ],
-  "ratingMatches": 6238,
+  "ratingMatches": 6240,
   "fixtures": [
     {
       "id": "575292",
@@ -99,7 +99,7 @@
       "home": "Sporting CP",
       "away": "Barça",
       "kickoff": "2027-01-20T20:00:00Z",
-      "homeElo": 1747,
+      "homeElo": 1749,
       "awayElo": 1877,
       "homeCrest": "https://crests.football-data.org/498.png",
       "awayCrest": "https://crests.football-data.org/81.png"

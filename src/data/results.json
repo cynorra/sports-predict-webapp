@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T11:49:47.239Z",
+  "generatedAt": "2026-12-23T11:40:06.474Z",
   "source": "SportAPI (sportapi.ai)",
   "days": 5,
   "matches": [
@@ -397,39 +397,6 @@
       "away": "Espanyol",
       "homeScore": 0,
       "awayScore": 2,
-      "status": "FT"
-    },
-    {
-      "id": 19196421,
-      "date": "2026-12-18",
-      "kickoff": "2026-12-18T19:30:00Z",
-      "league": "German Bundesliga",
-      "home": "Bayern Munich",
-      "away": "Bremen",
-      "homeScore": 2,
-      "awayScore": 0,
-      "status": "FT"
-    },
-    {
-      "id": 19196422,
-      "date": "2026-12-18",
-      "kickoff": "2026-12-18T17:30:00Z",
-      "league": "Italian Serie A",
-      "home": "Frosinone",
-      "away": "Lazio",
-      "homeScore": 2,
-      "awayScore": 6,
-      "status": "FT"
-    },
-    {
-      "id": 19196423,
-      "date": "2026-12-18",
-      "kickoff": "2026-12-18T19:45:00Z",
-      "league": "Italian Serie A",
-      "home": "Lecce",
-      "away": "Inter Milan",
-      "homeScore": 1,
-      "awayScore": 5,
       "status": "FT"
     }
   ]
