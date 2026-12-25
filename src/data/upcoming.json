@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T11:44:43.687Z",
+  "generatedAt": "2026-12-25T11:40:20.809Z",
   "source": "SportAPI (sportapi.ai)",
   "days": 4,
   "matches": [
@@ -121,6 +121,27 @@
       "league": "Premier League",
       "home": "Crystal Palace",
       "away": "Arsenal"
+    },
+    {
+      "id": 19467676,
+      "kickoff": "2026-12-28T18:00:00Z",
+      "league": "Portuguese Primeira Liga",
+      "home": "Marítimo",
+      "away": "Braga"
+    },
+    {
+      "id": 19467677,
+      "kickoff": "2026-12-28T18:45:00Z",
+      "league": "Portuguese Primeira Liga",
+      "home": "Gil Vicente",
+      "away": "Arouca"
+    },
+    {
+      "id": 19467678,
+      "kickoff": "2026-12-28T20:45:00Z",
+      "league": "Portuguese Primeira Liga",
+      "home": "Porto",
+      "away": "Nacional"
     }
   ]
 }
