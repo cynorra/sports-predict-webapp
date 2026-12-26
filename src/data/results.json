@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T17:44:55.149Z",
+  "generatedAt": "2026-12-26T22:05:42.127Z",
   "source": "SportAPI (sportapi.ai)",
   "days": 5,
   "matches": [
@@ -56,6 +56,28 @@
       "away": "Bournemouth",
       "homeScore": 1,
       "awayScore": 0,
+      "status": "FT"
+    },
+    {
+      "id": 19415973,
+      "date": "2026-12-26",
+      "kickoff": "2026-12-26T17:30:00Z",
+      "league": "Premier League",
+      "home": "Hull",
+      "away": "Liverpool",
+      "homeScore": 1,
+      "awayScore": 1,
+      "status": "FT"
+    },
+    {
+      "id": 19415974,
+      "date": "2026-12-26",
+      "kickoff": "2026-12-26T20:00:00Z",
+      "league": "Premier League",
+      "home": "Newcastle",
+      "away": "Man City",
+      "homeScore": 1,
+      "awayScore": 2,
       "status": "FT"
     }
   ]
