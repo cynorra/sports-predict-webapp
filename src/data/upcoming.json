@@ -1,78 +1,8 @@
 {
-  "generatedAt": "2026-12-26T11:07:56.314Z",
+  "generatedAt": "2026-12-26T17:44:56.079Z",
   "source": "SportAPI (sportapi.ai)",
   "days": 4,
   "matches": [
-    {
-      "id": 19415968,
-      "kickoff": "2026-12-26T12:30:00Z",
-      "league": "Premier League",
-      "home": "Aston Villa",
-      "away": "Leeds"
-    },
-    {
-      "id": 19415969,
-      "kickoff": "2026-12-26T15:00:00Z",
-      "league": "Premier League",
-      "home": "Everton",
-      "away": "Sunderland"
-    },
-    {
-      "id": 19415970,
-      "kickoff": "2026-12-26T15:00:00Z",
-      "league": "Premier League",
-      "home": "Fulham",
-      "away": "Brighton"
-    },
-    {
-      "id": 19415971,
-      "kickoff": "2026-12-26T15:00:00Z",
-      "league": "Premier League",
-      "home": "Ipswich",
-      "away": "Brentford"
-    },
-    {
-      "id": 19415972,
-      "kickoff": "2026-12-26T15:00:00Z",
-      "league": "Premier League",
-      "home": "Spurs",
-      "away": "Bournemouth"
-    },
-    {
-      "id": 19416054,
-      "kickoff": "2026-12-26T15:00:00Z",
-      "league": "Scottish Premiership",
-      "home": "Celtic",
-      "away": "Motherwell"
-    },
-    {
-      "id": 19416055,
-      "kickoff": "2026-12-26T15:00:00Z",
-      "league": "Scottish Premiership",
-      "home": "Dundee",
-      "away": "St. Mirren"
-    },
-    {
-      "id": 19416056,
-      "kickoff": "2026-12-26T15:00:00Z",
-      "league": "Scottish Premiership",
-      "home": "Falkirk",
-      "away": "Dundee Utd"
-    },
-    {
-      "id": 19416057,
-      "kickoff": "2026-12-26T15:00:00Z",
-      "league": "Scottish Premiership",
-      "home": "St. Johnstone",
-      "away": "Aberdeen"
-    },
-    {
-      "id": 19415973,
-      "kickoff": "2026-12-26T17:30:00Z",
-      "league": "Premier League",
-      "home": "Hull",
-      "away": "Liverpool"
-    },
     {
       "id": 19416058,
       "kickoff": "2026-12-26T17:45:00Z",
