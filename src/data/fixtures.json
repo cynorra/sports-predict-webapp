@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-27T11:17:20.888Z",
+  "generatedAt": "2026-12-28T13:26:35.413Z",
   "sources": [
     "football-data.org (results and fixtures)"
   ],
-  "ratingMatches": 6247,
+  "ratingMatches": 6251,
   "fixtures": [
     {
       "id": "575292",
@@ -122,7 +122,7 @@
       "away": "Arsenal",
       "kickoff": "2027-01-20T20:00:00Z",
       "homeElo": 1634,
-      "awayElo": 1814,
+      "awayElo": 1808,
       "homeCrest": "https://crests.football-data.org/90.png",
       "awayCrest": "https://crests.football-data.org/57.png"
     },
@@ -132,7 +132,7 @@
       "home": "Man United",
       "away": "Bayern",
       "kickoff": "2027-01-20T20:00:00Z",
-      "homeElo": 1539,
+      "homeElo": 1552,
       "awayElo": 1788,
       "homeCrest": "https://crests.football-data.org/66.png",
       "awayCrest": "https://crests.football-data.org/5.png"
