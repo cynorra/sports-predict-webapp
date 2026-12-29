@@ -1,43 +1,8 @@
 {
-  "generatedAt": "2026-12-29T02:00:53.373Z",
+  "generatedAt": "2026-12-29T23:48:02.184Z",
   "source": "SportAPI (sportapi.ai)",
   "days": 4,
   "matches": [
-    {
-      "id": 19515355,
-      "kickoff": "2026-12-29T18:45:00Z",
-      "league": "Portuguese Primeira Liga",
-      "home": "Casa Pia",
-      "away": "Famalicão"
-    },
-    {
-      "id": 19515357,
-      "kickoff": "2026-12-29T19:30:00Z",
-      "league": "Premier League",
-      "home": "Hull",
-      "away": "Leeds"
-    },
-    {
-      "id": 19515358,
-      "kickoff": "2026-12-29T19:30:00Z",
-      "league": "Premier League",
-      "home": "Spurs",
-      "away": "Brighton"
-    },
-    {
-      "id": 19515359,
-      "kickoff": "2026-12-29T20:15:00Z",
-      "league": "Premier League",
-      "home": "Everton",
-      "away": "Man City"
-    },
-    {
-      "id": 19515356,
-      "kickoff": "2026-12-29T20:45:00Z",
-      "league": "Portuguese Primeira Liga",
-      "home": "Benfica",
-      "away": "Sporting"
-    },
     {
       "id": 19554946,
       "kickoff": "2026-12-30T19:30:00Z",
