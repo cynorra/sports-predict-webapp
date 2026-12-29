@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-28T13:26:35.413Z",
+  "generatedAt": "2026-12-29T02:00:51.222Z",
   "sources": [
     "football-data.org (results and fixtures)"
   ],
-  "ratingMatches": 6251,
+  "ratingMatches": 6254,
   "fixtures": [
     {
       "id": "575292",
@@ -66,7 +66,7 @@
       "home": "Porto",
       "away": "Slavia Praha",
       "kickoff": "2027-01-19T20:00:00Z",
-      "homeElo": 1782,
+      "homeElo": 1785,
       "awayElo": 1445,
       "homeCrest": "https://crests.football-data.org/503.png",
       "awayCrest": "https://crests.football-data.org/930.png"
