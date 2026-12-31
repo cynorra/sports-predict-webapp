@@ -1,71 +1,8 @@
 {
-  "generatedAt": "2026-12-30T19:44:04.778Z",
+  "generatedAt": "2026-12-31T12:31:22.056Z",
   "source": "SportAPI (sportapi.ai)",
   "days": 4,
   "matches": [
-    {
-      "id": 19554960,
-      "kickoff": "2026-12-30T19:45:00Z",
-      "league": "Scottish Premiership",
-      "home": "Aberdeen",
-      "away": "Motherwell"
-    },
-    {
-      "id": 19554961,
-      "kickoff": "2026-12-30T19:45:00Z",
-      "league": "Scottish Premiership",
-      "home": "Dundee Utd",
-      "away": "Celtic"
-    },
-    {
-      "id": 19554962,
-      "kickoff": "2026-12-30T19:45:00Z",
-      "league": "Scottish Premiership",
-      "home": "Hibernian",
-      "away": "St. Mirren"
-    },
-    {
-      "id": 19554963,
-      "kickoff": "2026-12-30T19:45:00Z",
-      "league": "Scottish Premiership",
-      "home": "Kilmarnock",
-      "away": "Falkirk"
-    },
-    {
-      "id": 19554964,
-      "kickoff": "2026-12-30T19:45:00Z",
-      "league": "Scottish Premiership",
-      "home": "Rangers",
-      "away": "Dundee"
-    },
-    {
-      "id": 19554965,
-      "kickoff": "2026-12-30T19:45:00Z",
-      "league": "Scottish Premiership",
-      "home": "St. Johnstone",
-      "away": "Hearts"
-    },
-    {
-      "id": 19554945,
-      "kickoff": "2026-12-30T20:15:00Z",
-      "league": "Portuguese Primeira Liga",
-      "home": "Estoril",
-      "away": "Alverca"
-    },
-    {
-      "id": 19554951,
-      "kickoff": "2026-12-30T20:15:00Z",
-      "league": "Premier League",
-      "home": "Aston Villa",
-      "away": "Liverpool"
-    },
-    {
-      "id": 19554952,
-      "kickoff": "2026-12-30T20:15:00Z",
-      "league": "Premier League",
-      "home": "Ipswich",
-      "away": "Chelsea"
-    },
     {
       "id": 19602218,
       "kickoff": "2027-01-01T20:00:00Z",
@@ -254,6 +191,146 @@
       "league": "Portuguese Primeira Liga",
       "home": "Sporting",
       "away": "Santa Clara"
+    },
+    {
+      "id": 19647450,
+      "kickoff": "2027-01-03T11:30:00Z",
+      "league": "Italian Serie A",
+      "home": "Inter Milan",
+      "away": "Sassuolo"
+    },
+    {
+      "id": 19647465,
+      "kickoff": "2027-01-03T12:00:00Z",
+      "league": "Scottish Premiership",
+      "home": "Rangers",
+      "away": "Celtic"
+    },
+    {
+      "id": 19647449,
+      "kickoff": "2027-01-03T13:00:00Z",
+      "league": "Spanish La Liga",
+      "home": "Villarreal",
+      "away": "Sevilla"
+    },
+    {
+      "id": 19647451,
+      "kickoff": "2027-01-03T14:00:00Z",
+      "league": "Italian Serie A",
+      "home": "Como",
+      "away": "Lecce"
+    },
+    {
+      "id": 19647452,
+      "kickoff": "2027-01-03T14:00:00Z",
+      "league": "Italian Serie A",
+      "home": "Udinese",
+      "away": "Atalanta"
+    },
+    {
+      "id": 19647455,
+      "kickoff": "2027-01-03T14:00:00Z",
+      "league": "French Ligue 1",
+      "home": "Le Mans",
+      "away": "Lyon"
+    },
+    {
+      "id": 19647461,
+      "kickoff": "2027-01-03T14:00:00Z",
+      "league": "Premier League",
+      "home": "Chelsea",
+      "away": "Newcastle"
+    },
+    {
+      "id": 19647466,
+      "kickoff": "2027-01-03T14:30:00Z",
+      "league": "Scottish Premiership",
+      "home": "St. Mirren",
+      "away": "Aberdeen"
+    },
+    {
+      "id": 19647447,
+      "kickoff": "2027-01-03T15:15:00Z",
+      "league": "Spanish La Liga",
+      "home": "Real Madrid",
+      "away": "Getafe"
+    },
+    {
+      "id": 19647459,
+      "kickoff": "2027-01-03T15:30:00Z",
+      "league": "Portuguese Primeira Liga",
+      "home": "Moreirense",
+      "away": "Académico"
+    },
+    {
+      "id": 19647456,
+      "kickoff": "2027-01-03T16:15:00Z",
+      "league": "French Ligue 1",
+      "home": "Lille",
+      "away": "Strasbourg"
+    },
+    {
+      "id": 19647457,
+      "kickoff": "2027-01-03T16:15:00Z",
+      "league": "French Ligue 1",
+      "home": "Paris FC",
+      "away": "Le Havre"
+    },
+    {
+      "id": 19647462,
+      "kickoff": "2027-01-03T16:30:00Z",
+      "league": "Premier League",
+      "home": "Man City",
+      "away": "Spurs"
+    },
+    {
+      "id": 19647453,
+      "kickoff": "2027-01-03T17:00:00Z",
+      "league": "Italian Serie A",
+      "home": "Parma",
+      "away": "Napoli"
+    },
+    {
+      "id": 19647443,
+      "kickoff": "2027-01-03T17:30:00Z",
+      "league": "Spanish La Liga",
+      "home": "Málaga",
+      "away": "Elche"
+    },
+    {
+      "id": 19647444,
+      "kickoff": "2027-01-03T17:30:00Z",
+      "league": "Spanish La Liga",
+      "home": "Santander",
+      "away": "Athletic"
+    },
+    {
+      "id": 19647454,
+      "kickoff": "2027-01-03T19:45:00Z",
+      "league": "Italian Serie A",
+      "home": "Bologna",
+      "away": "Juventus"
+    },
+    {
+      "id": 19647458,
+      "kickoff": "2027-01-03T19:45:00Z",
+      "league": "French Ligue 1",
+      "home": "Lens",
+      "away": "PSG"
+    },
+    {
+      "id": 19647440,
+      "kickoff": "2027-01-03T20:00:00Z",
+      "league": "Spanish La Liga",
+      "home": "Celta Vigo",
+      "away": "Deportivo"
+    },
+    {
+      "id": 19647460,
+      "kickoff": "2027-01-03T20:30:00Z",
+      "league": "Portuguese Primeira Liga",
+      "home": "Vitória SC",
+      "away": "Rio Ave"
     }
   ]
 }
