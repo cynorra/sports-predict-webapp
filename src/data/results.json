@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T12:31:21.373Z",
+  "generatedAt": "2027-01-01T12:59:11.330Z",
   "source": "SportAPI (sportapi.ai)",
   "days": 5,
   "matches": [
@@ -111,39 +111,6 @@
       "away": "Man City",
       "homeScore": 0,
       "awayScore": 0,
-      "status": "FT"
-    },
-    {
-      "id": 19444061,
-      "date": "2026-12-27",
-      "kickoff": "2026-12-27T14:00:00Z",
-      "league": "Premier League",
-      "home": "Coventry",
-      "away": "Chelsea",
-      "homeScore": 1,
-      "awayScore": 3,
-      "status": "FT"
-    },
-    {
-      "id": 19444062,
-      "date": "2026-12-27",
-      "kickoff": "2026-12-27T16:30:00Z",
-      "league": "Premier League",
-      "home": "Man Utd",
-      "away": "Nottm Forest",
-      "homeScore": 2,
-      "awayScore": 0,
-      "status": "FT"
-    },
-    {
-      "id": 19444063,
-      "date": "2026-12-27",
-      "kickoff": "2026-12-27T19:00:00Z",
-      "league": "Premier League",
-      "home": "Crystal Palace",
-      "away": "Arsenal",
-      "homeScore": 1,
-      "awayScore": 1,
       "status": "FT"
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T12:31:22.056Z",
+  "generatedAt": "2027-01-01T12:59:12.191Z",
   "source": "SportAPI (sportapi.ai)",
   "days": 4,
   "matches": [
@@ -331,6 +331,20 @@
       "league": "Portuguese Primeira Liga",
       "home": "Vitória SC",
       "away": "Rio Ave"
+    },
+    {
+      "id": 19647446,
+      "kickoff": "2027-01-04T20:00:00Z",
+      "league": "Spanish La Liga",
+      "home": "Betis",
+      "away": "Alavés"
+    },
+    {
+      "id": 16122962,
+      "kickoff": "2027-01-04T20:15:00Z",
+      "league": "Portuguese Primeira Liga",
+      "home": "Estoril",
+      "away": "Marítimo"
     }
   ]
 }
