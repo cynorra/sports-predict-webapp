@@ -1,15 +1,8 @@
 {
-  "generatedAt": "2027-01-01T23:53:15.016Z",
+  "generatedAt": "2027-01-02T11:38:15.283Z",
   "source": "SportAPI (sportapi.ai)",
   "days": 4,
   "matches": [
-    {
-      "id": 19626325,
-      "kickoff": "2027-01-02T11:30:00Z",
-      "league": "Italian Serie A",
-      "home": "Cagliari",
-      "away": "Genoa"
-    },
     {
       "id": 19626336,
       "kickoff": "2027-01-02T12:30:00Z",
@@ -338,6 +331,62 @@
       "league": "Portuguese Primeira Liga",
       "home": "Estoril",
       "away": "Marítimo"
+    },
+    {
+      "id": 19716288,
+      "kickoff": "2027-01-05T17:30:00Z",
+      "league": "Italian Serie A",
+      "home": "Genoa",
+      "away": "Monza"
+    },
+    {
+      "id": 19716289,
+      "kickoff": "2027-01-05T17:30:00Z",
+      "league": "Italian Serie A",
+      "home": "Venezia",
+      "away": "Roma"
+    },
+    {
+      "id": 19716291,
+      "kickoff": "2027-01-05T19:30:00Z",
+      "league": "Premier League",
+      "home": "Arsenal",
+      "away": "Brentford"
+    },
+    {
+      "id": 19716292,
+      "kickoff": "2027-01-05T19:30:00Z",
+      "league": "Premier League",
+      "home": "Brighton",
+      "away": "Bournemouth"
+    },
+    {
+      "id": 19716293,
+      "kickoff": "2027-01-05T19:30:00Z",
+      "league": "Premier League",
+      "home": "Everton",
+      "away": "Aston Villa"
+    },
+    {
+      "id": 19716294,
+      "kickoff": "2027-01-05T19:30:00Z",
+      "league": "Premier League",
+      "home": "Nottm Forest",
+      "away": "Hull"
+    },
+    {
+      "id": 19716290,
+      "kickoff": "2027-01-05T19:45:00Z",
+      "league": "Italian Serie A",
+      "home": "AC Milan",
+      "away": "Fiorentina"
+    },
+    {
+      "id": 19716295,
+      "kickoff": "2027-01-05T20:15:00Z",
+      "league": "Premier League",
+      "home": "Sunderland",
+      "away": "Liverpool"
     }
   ]
 }
