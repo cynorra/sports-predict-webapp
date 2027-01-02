@@ -10,9 +10,10 @@ interface Props {
   ogType?: 'website' | 'article';
   jsonLd?: Record<string, unknown> | Record<string, unknown>[];
   noindex?: boolean;
+  noAds?: boolean;
   image?: { url: string; alt: string };
 }
-const { title, description, canonical, ogType = 'website', jsonLd, noindex = false, image } = Astro.props;
+const { title, description, canonical, ogType = 'website', jsonLd, noindex = false, noAds = false, image } = Astro.props;
 const ogImage = image ? new URL(image.url, Astro.site).href : new URL('/og-default.png', Astro.site).href;
 const url = canonical ?? new URL(Astro.url.pathname, Astro.site).href;
 const SITE_NAME = 'Soccer Games Today';
@@ -108,6 +109,6 @@ const here = Astro.url.pathname.replace(/\/$/, '');
       </div>
       <p class="border-t border-slate-700 py-4 text-center text-xs">© {new Date().getFullYear()} {SITE_NAME}. Not betting advice; for information and entertainment only.</p>
     </footer>
-    <ConsentBanner />
+    <ConsentBanner noAds={noAds || noindex} />
   </body>
 </html>

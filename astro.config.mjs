@@ -16,7 +16,7 @@ export default defineConfig({
   output: 'static',
   adapter: node({ mode: 'standalone' }),
   integrations: [react(), sitemap({
-    filter: (p) => !p.includes('/profile'),
+    filter: (p) => !p.includes('/profile') && !p.includes('/leaderboard'),
     serialize(item) {
       const d = lastmod.get(new URL(item.url).pathname);
       if (d) item.lastmod = d.toISOString();

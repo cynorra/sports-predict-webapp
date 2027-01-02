@@ -36,7 +36,7 @@ if (entry.id === 'author') {
 }
 ---
 
-<Base title={d.title} description={d.description} jsonLd={ld.length ? ld : undefined}>
+<Base title={d.title} description={d.description} jsonLd={ld.length ? ld : undefined} noAds>
   <article class="mx-auto max-w-3xl">
     <h1 class="text-6xl font-extrabold uppercase">{d.title}</h1>
     <p class="mt-1 text-sm text-slate-500">Last updated: {d.updatedAt.toLocaleDateString('en-US', { day: 'numeric', month: 'long', year: 'numeric' })}</p>
