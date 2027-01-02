@@ -1,8 +1,140 @@
 {
-  "generatedAt": "2027-01-01T23:53:14.261Z",
+  "generatedAt": "2027-01-02T18:36:05.475Z",
   "source": "SportAPI (sportapi.ai)",
   "days": 5,
   "matches": [
+    {
+      "id": 19626325,
+      "date": "2027-01-02",
+      "kickoff": "2027-01-02T11:30:00Z",
+      "league": "Italian Serie A",
+      "home": "Cagliari",
+      "away": "Genoa",
+      "homeScore": 2,
+      "awayScore": 1,
+      "status": "FT"
+    },
+    {
+      "id": 19626326,
+      "date": "2027-01-02",
+      "kickoff": "2027-01-02T14:00:00Z",
+      "league": "Italian Serie A",
+      "home": "Fiorentina",
+      "away": "Lazio",
+      "homeScore": 5,
+      "awayScore": 2,
+      "status": "FT"
+    },
+    {
+      "id": 19626327,
+      "date": "2027-01-02",
+      "kickoff": "2027-01-02T14:00:00Z",
+      "league": "Italian Serie A",
+      "home": "Torino",
+      "away": "Venezia",
+      "homeScore": 2,
+      "awayScore": 1,
+      "status": "FT"
+    },
+    {
+      "id": 19626330,
+      "date": "2027-01-02",
+      "kickoff": "2027-01-02T16:00:00Z",
+      "league": "French Ligue 1",
+      "home": "Brest",
+      "away": "Marseille",
+      "homeScore": 2,
+      "awayScore": 1,
+      "status": "FT"
+    },
+    {
+      "id": 19626336,
+      "date": "2027-01-02",
+      "kickoff": "2027-01-02T12:30:00Z",
+      "league": "Premier League",
+      "home": "Brighton",
+      "away": "Man Utd",
+      "homeScore": 4,
+      "awayScore": 2,
+      "status": "FT"
+    },
+    {
+      "id": 19626337,
+      "date": "2027-01-02",
+      "kickoff": "2027-01-02T15:00:00Z",
+      "league": "Premier League",
+      "home": "Arsenal",
+      "away": "Ipswich",
+      "homeScore": 2,
+      "awayScore": 0,
+      "status": "FT"
+    },
+    {
+      "id": 19626338,
+      "date": "2027-01-02",
+      "kickoff": "2027-01-02T15:00:00Z",
+      "league": "Premier League",
+      "home": "Brentford",
+      "away": "Crystal Palace",
+      "homeScore": 4,
+      "awayScore": 4,
+      "status": "FT"
+    },
+    {
+      "id": 19626339,
+      "date": "2027-01-02",
+      "kickoff": "2027-01-02T15:00:00Z",
+      "league": "Premier League",
+      "home": "Liverpool",
+      "away": "Coventry",
+      "homeScore": 2,
+      "awayScore": 1,
+      "status": "FT"
+    },
+    {
+      "id": 19626340,
+      "date": "2027-01-02",
+      "kickoff": "2027-01-02T15:00:00Z",
+      "league": "Premier League",
+      "home": "Nottm Forest",
+      "away": "Fulham",
+      "homeScore": 1,
+      "awayScore": 0,
+      "status": "FT"
+    },
+    {
+      "id": 19626341,
+      "date": "2027-01-02",
+      "kickoff": "2027-01-02T15:00:00Z",
+      "league": "Premier League",
+      "home": "Sunderland",
+      "away": "Hull",
+      "homeScore": 0,
+      "awayScore": 1,
+      "status": "FT"
+    },
+    {
+      "id": 19647442,
+      "date": "2027-01-02",
+      "kickoff": "2027-01-02T15:15:00Z",
+      "league": "Spanish La Liga",
+      "home": "Levante",
+      "away": "Valencia",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "FT"
+    },
+    {
+      "id": 19647445,
+      "date": "2027-01-02",
+      "kickoff": "2027-01-02T13:00:00Z",
+      "league": "Spanish La Liga",
+      "home": "Rayo",
+      "away": "Atlético",
+      "homeScore": 1,
+      "awayScore": 2,
+      "status": "FT"
+    },
     {
       "id": 19602218,
       "date": "2027-01-01",
